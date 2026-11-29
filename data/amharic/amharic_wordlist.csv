@@ -1,0 +1,816 @@
+amharic,pos,english_glosses,n_glosses
+ሀብታም,adj,rich,1
+ለስላሳ,adj,soft; smooth,2
+ሌላ,adj,different,1
+ልክ,adj,fair,1
+መላጣ,adj,bald,1
+መራራ,adj,bitter,1
+መጥፎ,adj,terrible; bad,2
+ሙቅ,adj,warm; hot,2
+ሞኝ,adj,stupid; silly,2
+ረባሽ,adj,noisy,1
+ረጅም,adj,long; tall; high,3
+ሮዝ,adj,pink,1
+ሰማያዊ,adj,blue,1
+ሰነፍ,adj,lazy,1
+ሰፊ,adj,wide,1
+ስግብግብ,adj,selfish,1
+ሻካራ,adj,rough,1
+ቀላል,adj,light; easy,2
+ቀስ,adj,slow,1
+ቀናተኛ,adj,jealous,1
+ቀዝቃዛ,adj,cold; cool,2
+ቀይ,adj,red,1
+ቀጭን,adj,thin,1
+ቁጡ,adj,angry,1
+ቆሻሻ,adj,disgusting; messy; dirty,3
+ቆንጆ,adj,pretty; lovely; cute; amazing; adorable; fancy; beautiful,7
+ቡኒ,adj,brown,1
+ቢጫ,adj,yellow,1
+ባለጌ,adj,naughty; rude,2
+ባዶ,adj,empty,1
+ብልሹ,adj,spoiled,1
+ብርቱካናማ,adj,orange,1
+ብቻ,adj,lonely,1
+ተጫዋች,adj,playful; jolly,2
+ትልቅ,adj,enormous; huge; big; large,4
+ትንሽ,adj,little; small; young,3
+ነጭ,adj,white,1
+ንጹህ,adj,clear; clean; tidy,3
+አረንጓዴ,adj,green,1
+አሮጌ,adj,old,1
+አስቀያሚ,adj,ugly,1
+አስቂኝ,adj,funny,1
+አስፈሪ,adj,scary,1
+አውሬ,adj,wild,1
+አዲስ,adj,new,1
+እርጥብ,adj,wet,1
+እብድ,adj,crazy,1
+እንቅልፋም,adj,sleepy,1
+ከባድ,adj,heavy; difficult,2
+ኩርፊተኛ,adj,grumpy,1
+ክፍት,adj,open,1
+ኮምጣጣ,adj,sour,1
+ወይን ጠጅ,adj,purple,1
+ወፍራም,adj,chubby; thick; fat,3
+ውሸት,adj,fake,1
+ዓይናፋር,adj,shy,1
+ዝግጁ,adj,ready,1
+ዥንጉርጉር,adj,colorful,1
+ይቅርታ,adj,sorry,1
+ደህና,adj,fine; safe,2
+ደረቅ,adj,dry,1
+ደስተኛ,adj,happy; glad; excited,3
+ደካማ,adj,weak; tired,2
+ድሀ,adj,poor,1
+ድብቅ,adj,hidden,1
+ጀግና,adj,brave,1
+ግም,adj,smelly,1
+ግራጫ,adj,gray,1
+ጎበዝ,adj,helpful; clever; smart,3
+ጠባብ,adj,tight,1
+ጠንካራ,adj,powerful; hard; tough; fit; strong,5
+ጣፋጭ,adj,sweet; delicious; yummy; tasty,4
+ጤነኛ,adj,healthy,1
+ጥሩ,adj,kind; nice; good; great,4
+ጥቁር,adj,black,1
+ጨለማ,adj,dark,1
+ጨዋ,adj,polite; gentle,2
+ጮክ,adj,loud,1
+ፀጉራም,adj,hairy; furry,2
+ፈሪ,adj,scared; frightened,2
+ፈጣን,adj,fast,1
+ሀብሀብ,noun,melon,1
+ሀገር,noun,country,1
+ሂሳብ,noun,math,1
+ሄሊኮፕተር,noun,helicopter,1
+ህልም,noun,dream,1
+ህመም,noun,pain,1
+ሆቴል,noun,hotel,1
+ሆድ,noun,stomach,1
+ሊጥ,noun,dough,1
+ሊፍት,noun,elevator,1
+ላም,noun,cow,1
+ላስቲክ,noun,rubber; band; plastic,3
+ላባ,noun,feather,1
+ላይ,noun,top,1
+ላጲስ,noun,eraser,1
+ሌባ,noun,thief,1
+ልብ,noun,heart,1
+ልብስ,noun,laundry; clothes; costume,3
+ልዕልት,noun,princess,1
+ልደት,noun,birthday,1
+ልጅ,noun,kid; child,2
+ሎሊፖፕ,noun,lollipop,1
+ሎሚ,noun,lime; lemon,2
+ሐኪም,noun,doctor,1
+ሐኪም ቤት,noun,hospital,1
+ሕፃን,noun,baby,1
+መልአክ,noun,angel,1
+መረብ,noun,net,1
+መሬት,noun,floor; ground; earth; land,4
+መርከብ,noun,ship,1
+መርዝ,noun,poison,1
+መርፌ,noun,needle; pin,2
+መሰላል,noun,ladder,1
+መሳቢያ,noun,drawer,1
+መስመር,noun,line; row,2
+መስቀል,noun,cross,1
+መስቀያ,noun,hook; hanger,2
+መስታወት,noun,mirror,1
+መስኮት,noun,window,1
+መቀመጫ,noun,seat,1
+መቀስ,noun,scissors,1
+መብረቅ,noun,lightning,1
+መብራት,noun,light,1
+መታጠቢያ,noun,sink,1
+መነጽር,noun,sunglasses,1
+መንታ,noun,twin,1
+መንገድ,noun,path; street; way; road; trail; track,6
+መኝታ ቤት,noun,bedroom,1
+መኪና,noun,vehicle; truck; jeep; car,4
+መክሰስ,noun,snack,1
+መወልወያ,noun,mop,1
+መውጫ,noun,exit,1
+መደርደሪያ,noun,shelf; bookcase; bookshelf,3
+መድኃኒት,noun,medicine,1
+መዶሻ,noun,hammer,1
+መጀመሪያ,noun,start,1
+መጋረጃ,noun,curtain,1
+መጋዝ,noun,saw,1
+መጥረቢያ,noun,axe,1
+መጥበሻ,noun,pan,1
+መጫወቻ,noun,toy; blocks,2
+መጽሐፍ,noun,book,1
+መፍጫ,noun,mixer,1
+ሙቀት,noun,heat,1
+ሙዚቃ,noun,music,1
+ሙዝ,noun,banana,1
+ሙጫ,noun,glue,1
+ሚስት,noun,wife,1
+ሚስጥር,noun,mystery; secret,2
+ሚዛን,noun,scale,1
+ሚዳቋ,noun,deer,1
+ማራገቢያ,noun,fan,1
+ማር,noun,honey,1
+ማርማላታ,noun,jelly; jam,2
+ማሲንቆ,noun,violin,1
+ማስቲካ,noun,gum,1
+ማስክ,noun,mask,1
+ማሽን,noun,machine,1
+ማበጠሪያ,noun,comb,1
+ማብሪያ,noun,switch,1
+ማታ,noun,evening; night,2
+ማንኪያ,noun,spoon; teaspoon,2
+ማክሰኞ,noun,Tuesday,1
+ሜዳ,noun,field,1
+ምላጭ,noun,razor,1
+ምልክት,noun,sign; mark,2
+ምርኩዝ,noun,cane,1
+ምሳ,noun,lunch,1
+ምንጣፍ,noun,rug; carpet,2
+ምድጃ,noun,stove; grill,2
+ምግብ,noun,food; meal,2
+ምግብ ቤት,noun,restaurant,1
+ሞተር,noun,motor; motorcycle,2
+ሥጋ,noun,meat; beef,2
+ረቡዕ,noun,Wednesday,1
+ሩዝ,noun,rice,1
+ራስ,noun,head,1
+ራት,noun,dinner,1
+ሬዲዮ,noun,radio,1
+ርችት,noun,firework,1
+ሮቦት,noun,robot,1
+ሮዝ,noun,pink,1
+ሰላም,noun,peace,1
+ሰላጣ,noun,salad,1
+ሰሌዳ,noun,board; blackboard,2
+ሰማያዊ,noun,blue,1
+ሰማይ,noun,sky,1
+ሰንሰለት,noun,chain,1
+ሰው,noun,person; human,2
+ሰውነት,noun,body,1
+ሰውዬ,noun,man,1
+ሰዓት,noun,clock; time; watch,3
+ሰይፍ,noun,sword,1
+ሰጎን,noun,ostrich,1
+ሰፈር,noun,village,1
+ሱሪ,noun,pants,1
+ሱቅ,noun,grocery; store; shop,3
+ሱፍ,noun,sunflower,1
+ሳህን,noun,dish; plate,2
+ሳሙና,noun,soap,1
+ሳምንት,noun,week,1
+ሳር,noun,lawn; grass; hay,3
+ሳንቲም,noun,coin,1
+ሳንድዊች,noun,sandwich,1
+ሳጥን,noun,case,1
+ሴት ልጅ,noun,daughter; girl,2
+ሴትዮ,noun,woman; lady,2
+ስልክ,noun,phone; telephone,2
+ስም,noun,name,1
+ስራ,noun,work; job,2
+ስር,noun,root,1
+ስንዴ,noun,wheat,1
+ስኳር,noun,sugar,1
+ስዕል,noun,picture,1
+ስጦታ,noun,present; gift,2
+ስፖርት,noun,exercise; sport,2
+ሶስት ማዕዘን,noun,triangle,1
+ሶፋ,noun,armchair; couch,2
+ሶፍት,noun,napkin,1
+ሸሚዝ,noun,blouse; shirt,2
+ሸረሪት,noun,spider,1
+ሸርተቴ,noun,slide,1
+ሸክላ,noun,clay; brick,2
+ሹራብ,noun,sweater,1
+ሹካ,noun,fork,1
+ሹፌር,noun,driver,1
+ሻማ,noun,candle,1
+ሻምፖ,noun,shampoo,1
+ሻርፕ,noun,scarf,1
+ሻንጣ,noun,luggage,1
+ሻወር,noun,shower,1
+ሻይ,noun,tea,1
+ሽልማት,noun,prize; reward,2
+ሽርሽር,noun,picnic; walk,2
+ሽርጥ,noun,apron,1
+ሽቦ,noun,wire,1
+ሽቶ,noun,perfume,1
+ሽንት ቤት,noun,bathroom; toilet,2
+ሽንኩርት,noun,onion,1
+ሽጉጥ,noun,gun,1
+ሾርባ,noun,soup,1
+ቀለም,noun,paint; ink; color,3
+ቀልድ,noun,joke,1
+ቀሚስ,noun,dress; skirt,2
+ቀስተ ደመና,noun,rainbow,1
+ቀስት,noun,arrow; bow,2
+ቀበሮ,noun,fox,1
+ቀበቶ,noun,belt,1
+ቀን,noun,day; noon,2
+ቀንድ,noun,horn,1
+ቀዳዳ,noun,hole; leak,2
+ቁልቋል,noun,cactus,1
+ቁልፍ,noun,lock; key; button,3
+ቁም ሳጥን,noun,cabinet; closet,2
+ቁራጭ,noun,piece,1
+ቁስል,noun,cut,1
+ቁንጫ,noun,flea,1
+ቁጥር,noun,number,1
+ቃሪያ,noun,pepper,1
+ቅርንጫፍ,noun,branch,1
+ቅርጫት,noun,basket,1
+ቅርጽ,noun,shape,1
+ቅርፊት,noun,shell,1
+ቅባት,noun,lotion,1
+ቅቤ,noun,butter,1
+ቅዠት,noun,nightmare,1
+ቅጠል,noun,leaf,1
+ቆሻሻ,noun,junk; waste,2
+ቆዳ,noun,leather; skin,2
+ቋንቋ,noun,language,1
+በረንዳ,noun,porch,1
+በረዶ,noun,ice,1
+በሬ,noun,bull,1
+በር,noun,gate; door,2
+በርሜል,noun,barrel,1
+በሽተኛ,noun,patient,1
+በቀቀን,noun,parrot,1
+በቅሎ,noun,mule,1
+በቆሎ,noun,corn,1
+በዓል,noun,festival; holiday,2
+በግ,noun,sheep,1
+ቡችላ,noun,puppy,1
+ቡና,noun,coffee,1
+ቡፌ,noun,cupboard,1
+ቢላዋ,noun,knife,1
+ቢራቢሮ,noun,butterfly,1
+ቢሮ,noun,office,1
+ቢጫ,noun,yellow,1
+ባህር,noun,sea,1
+ባልዲ,noun,bucket,1
+ባቄላ,noun,bean,1
+ባቡር,noun,train,1
+ባትሪ,noun,battery; flashlight,2
+ባንዲራ,noun,flag,1
+ቤተ ክርስቲያን,noun,church,1
+ቤተሰብ,noun,family,1
+ቤት,noun,house; home,2
+ብረት,noun,metal,1
+ብሩሽ,noun,brush,1
+ብር,noun,silver; money,2
+ብርቱካን,noun,orange,1
+ብርድ ልብስ,noun,blanket,1
+ብርጭቆ,noun,glass,1
+ብስኩት,noun,cookie,1
+ብስክሌት,noun,bicycle,1
+ብይ,noun,marble,1
+ቦርሳ,noun,wallet; purse; bag,3
+ቦቲ,noun,boot,1
+ቦታ,noun,place; space; spot,3
+ቧንቧ,noun,faucet; pipe; tap,3
+ቪዲዮ,noun,video,1
+ተረት,noun,story,1
+ተረከዝ,noun,heel,1
+ተራ,noun,turn,1
+ተራራ,noun,mountain,1
+ተክል,noun,plant,1
+ተጫዋች,noun,player,1
+ቱቦ,noun,hose; tube,2
+ቲማቲም,noun,tomato,1
+ቲቪ,noun,TV,1
+ታንከር,noun,tank,1
+ታክሲ,noun,van; taxi,2
+ቴሌቪዥን,noun,television,1
+ትላንት,noun,yesterday,1
+ትል,noun,caterpillar; worm; bug,3
+ትምህርት ቤት,noun,school,1
+ትሪ,noun,tray,1
+ትራስ,noun,cushion; pillow,2
+ትንኝ,noun,mosquito,1
+ትከሻ,noun,shoulder,1
+ቸኮሌት,noun,chocolate,1
+ችግር,noun,trouble,1
+ነርስ,noun,nurse,1
+ነብር,noun,tiger; leopard,2
+ነገር,noun,thing,1
+ነጎድጓድ,noun,thunder,1
+ነጭ,noun,white,1
+ነፋስ,noun,wind,1
+ናና,noun,mint,1
+ንብ,noun,bee,1
+ንጉሥ,noun,king,1
+ንግሥት,noun,queen,1
+አለንጋ,noun,whip,1
+አልጋ,noun,bed; crib,2
+አመድ,noun,ash,1
+አምቡላንስ,noun,ambulance,1
+አምባር,noun,bracelet,1
+አምፑል,noun,lamp; bulb,2
+አረንጓዴ,noun,green,1
+አረፋ,noun,bubble,1
+አራት ማዕዘን,noun,square,1
+አሸዋ,noun,sand,1
+አሻንጉሊት,noun,doll,1
+አበባ,noun,flower,1
+አባባ,noun,daddy,1
+አቧራ,noun,dust,1
+አቮካዶ,noun,avocado,1
+አትክልት,noun,vegetable,1
+አንሶላ,noun,sheet,1
+አንበሳ,noun,lion,1
+አንገት,noun,neck,1
+አካፋ,noun,spade,1
+አክስት,noun,aunt,1
+አውራ ጣት,noun,thumb,1
+አውሮፕላን,noun,aeroplane; jet; plane,3
+አውቶቡስ,noun,bus,1
+አዞ,noun,crocodile,1
+አይስክሬም,noun,ice-cream,1
+አይብ,noun,cheese,1
+አይጥ,noun,rat; mouse,2
+አደይ አበባ,noun,daisy,1
+አደጋ,noun,wreck; emergency,2
+አዳራሽ,noun,hall,1
+አጃ,noun,oat,1
+አግዳሚ ወንበር,noun,bench,1
+አጎት,noun,uncle,1
+አጥር,noun,hedge; fence,2
+አጥንት,noun,bone,1
+አፈር,noun,soil,1
+አፍ,noun,mouth,1
+አፍንጫ,noun,nose,1
+አፕል,noun,apple,1
+እሁድ,noun,Sunday,1
+እህት,noun,sister,1
+እረፍት,noun,vacation,1
+እርሳስ,noun,pencil,1
+እርሻ,noun,farm,1
+እርግብ,noun,dove; pigeon,2
+እርጎ,noun,yogurt,1
+እሳት,noun,flame; fire,2
+እስር ቤት,noun,jail,1
+እስክሪብቶ,noun,pen,1
+እሾህ,noun,spike,1
+እባብ,noun,snake,1
+እናት,noun,mother,1
+እንስሳ,noun,animal,1
+እንሽላሊት,noun,lizard,1
+እንቁላል,noun,egg,1
+እንቁራሪት,noun,frog,1
+እንቅልፍ,noun,nap,1
+እንቆቅልሽ,noun,puzzle,1
+እንጆሪ,noun,strawberry; berry,2
+እንግዳ,noun,stranger,1
+እንጨት,noun,log; twig; wood; pole,4
+እውነት,noun,truth,1
+እጅ,noun,palm; hand; arm,3
+እግር,noun,paw; foot; leg,3
+ኦቾሎኒ,noun,peanut; nut,2
+ከለር,noun,crayon,1
+ከረሜላ,noun,candy,1
+ከሰል,noun,coal,1
+ከበሮ,noun,drum,1
+ከተማ,noun,town; city,2
+ከንፈር,noun,lip,1
+ኩምቢ,noun,trunk,1
+ኩሬ,noun,pond; puddle,2
+ኩሽና,noun,kitchen,1
+ኩባያ,noun,mug; cup,2
+ኪስ,noun,pocket,1
+ኪኒን,noun,pill,1
+ካልሲ,noun,sock,1
+ካሜራ,noun,camera,1
+ካርቱን,noun,cartoon,1
+ካርቶን,noun,box; cardboard,2
+ካርድ,noun,card,1
+ካሮት,noun,carrot,1
+ካናቴራ,noun,vest,1
+ካውያ,noun,iron,1
+ኬክ,noun,cake; muffin,2
+ክረምት,noun,summer,1
+ክራቫት,noun,tie,1
+ክሬም,noun,cream,1
+ክር,noun,string; thread; yarn,3
+ክብ,noun,circle,1
+ክብሪት,noun,match,1
+ክንፍ,noun,wing,1
+ክፍል,noun,room; class; classroom,3
+ኮምፒውተር,noun,computer,1
+ኮርኒስ,noun,ceiling,1
+ኮት,noun,coat,1
+ኮከብ,noun,star,1
+ኮክ,noun,peach,1
+ኮፍያ,noun,cap; hat,2
+ኳስ,noun,football,1
+ወረቀት,noun,paper,1
+ወርቅ,noun,gold,1
+ወተት,noun,milk,1
+ወታደር,noun,soldier,1
+ወንበር,noun,chair,1
+ወንዝ,noun,creek; river; stream,3
+ወንድ ልጅ,noun,boy,1
+ወንድም,noun,brother,1
+ወይን,noun,grape,1
+ወይን ጠጅ,noun,purple,1
+ወገብ,noun,waist,1
+ወጥ,noun,sauce,1
+ወፍ,noun,bird,1
+ወፍጮ ቤት,noun,mill,1
+ዋሻ,noun,cave,1
+ዋሽንት,noun,flute,1
+ዋንጫ,noun,trophy,1
+ውሃ,noun,water,1
+ውሻ,noun,dog,1
+ውድድር,noun,race,1
+ዓመት,noun,year,1
+ዓሣ,noun,fish,1
+ዓይን,noun,eye,1
+ዕቃ,noun,object; stuff; jar; furniture; tool,5
+ዘበኛ,noun,guard,1
+ዘይት,noun,oil,1
+ዘፈን,noun,song,1
+ዘፋኝ,noun,musician,1
+ዚፕ,noun,zipper,1
+ዛሬ,noun,today,1
+ዛፍ,noun,tree,1
+ዜሮ,noun,zero,1
+ዜና,noun,news,1
+ዝሆን,noun,elephant,1
+ዝናብ,noun,storm; rain,2
+ዝንብ,noun,fly,1
+ዥዋዥዌ,noun,swing,1
+የሜዳ አህያ,noun,zebra,1
+የሸረሪት ድር,noun,cobweb,1
+የቆሻሻ ዕቃ,noun,bin,1
+የወፍ ቤት,noun,nest,1
+የድመት ግልገል,noun,kitten,1
+ዩኒፎርም,noun,uniform,1
+ደመና,noun,cloud,1
+ደረት,noun,chest,1
+ደረጃ,noun,stair; step,2
+ደብተር,noun,notebook,1
+ደወል,noun,bell,1
+ዱላ,noun,club; stick,2
+ዱቄት,noun,powder,1
+ዱባ,noun,squash; pumpkin,2
+ዳር,noun,shore,1
+ዳክዬ,noun,duck,1
+ዳገት,noun,hill,1
+ድልድይ,noun,bridge,1
+ድመት,noun,cat,1
+ድምፅ,noun,sound; voice,2
+ድስት,noun,pot,1
+ድብድብ,noun,fight,1
+ድንች,noun,potato,1
+ድንኳን,noun,tent,1
+ድንጋይ,noun,stone; rock,2
+ድግስ,noun,party,1
+ዶሮ,noun,chicken,1
+ጀልባ,noun,boat,1
+ጀግና,noun,hero,1
+ጃንጥላ,noun,umbrella,1
+ጃኬት,noun,jacket,1
+ጅራት,noun,tail,1
+ጆሮ,noun,ear,1
+ጆኒያ,noun,sack,1
+ጆግ,noun,jug,1
+ገመድ,noun,cord; cable; rope; leash,4
+ገበሬ,noun,farmer,1
+ገበያ,noun,market,1
+ገንዳ,noun,bathtub,1
+ገደል,noun,cliff,1
+ጉልበት,noun,knee; power,2
+ጉማሬ,noun,hippo,1
+ጉም,noun,mist; fog,2
+ጉንዳን,noun,ant,1
+ጉንፋን,noun,cold,1
+ጉድጓድ,noun,pit; well,2
+ጉጉት,noun,owl,1
+ጋሪ,noun,cart; wagon,2
+ጋሻ,noun,shield,1
+ጋዝ,noun,gas,1
+ጌጥ,noun,ornament; jewel; jewelry,3
+ግራ,noun,left,1
+ግራጫ,noun,gray,1
+ግቢ,noun,backyard; yard,2
+ግድግዳ,noun,wall,1
+ግጥም,noun,poem,1
+ጎል,noun,goal,1
+ጎማ,noun,wheel; tire,2
+ጎረቤት,noun,neighbor,1
+ጎርፍ,noun,flood,1
+ጎን,noun,side,1
+ጎድጓዳ ሳህን,noun,bowl,1
+ጎጆ ቤት,noun,hut,1
+ጓሮ,noun,garden,1
+ጓንት,noun,glove,1
+ጓደኛ,noun,friend,1
+ጠመኔ,noun,chalk,1
+ጠረጴዛ,noun,desk; table,2
+ጠርሙስ,noun,bottle,1
+ጠዋት,noun,morning; sunrise,2
+ጠጠር,noun,pebble,1
+ጡሩምባ,noun,trumpet,1
+ጡንቻ,noun,muscle,1
+ጣሪያ,noun,roof,1
+ጣት,noun,finger; toe,2
+ጥላ,noun,shadow; shade,2
+ጥርስ,noun,tooth,1
+ጥቁር,noun,black,1
+ጥንቸል,noun,rabbit,1
+ጥንዚዛ,noun,beetle,1
+ጥያቄ,noun,quiz; question,2
+ጥፍር,noun,nail,1
+ጦር,noun,spear,1
+ጦጣ,noun,monkey,1
+ጨለማ,noun,dark,1
+ጨረቃ,noun,moon,1
+ጨርቅ,noun,cloth; rag,2
+ጨዋታ,noun,fun; game; play,3
+ጨው,noun,salt,1
+ጩኸት,noun,noise,1
+ጫማ,noun,shoe,1
+ጫካ,noun,jungle; forest,2
+ጫፍ,noun,tip,1
+ጭማቂ,noun,juice,1
+ጭራቅ,noun,giant; monster,2
+ጭስ,noun,smoke,1
+ጭቃ,noun,swamp; mud,2
+ጭንቅላት,noun,brain,1
+ጭፈራ,noun,dance,1
+ጺም,noun,mustache,1
+ጽጌረዳ,noun,rose,1
+ፀሐይ,noun,sunshine; sun,2
+ፀጉር,noun,hair; fur,2
+ፀጉር ቆራጭ,noun,barber,1
+ፈረስ,noun,horse; pony,2
+ፈተና,noun,test,1
+ፈንድሻ,noun,popcorn,1
+ፉሽካ,noun,whistle,1
+ፊልም,noun,film; movie,2
+ፊት,noun,face,1
+ፊኛ,noun,balloon,1
+ፊደል,noun,letter,1
+ፌንጣ,noun,cricket,1
+ፍሪጅ,noun,fridge; freezer; refrigerator,3
+ፍራሽ,noun,mattress,1
+ፍራፍሬ,noun,fruit,1
+ፍቅር,noun,love,1
+ፍየል,noun,goat,1
+ፎቅ,noun,building; tower,2
+ፎቶ,noun,photo,1
+ፎጣ,noun,towel,1
+ፒዛ,noun,pizza,1
+ፓርክ,noun,park,1
+ፓስታ,noun,spaghetti; pasta,2
+ፓይለት,noun,pilot,1
+ፕላስተር,noun,tape; bandage,2
+ፖሊስ,noun,cop; police,2
+ፖስታ,noun,envelope,1
+उफ् ማለት,verb,sigh,1
+ህልም ማየት,verb,dream,1
+መሄድ,verb,go; walk; leave; travel,4
+መሆን,verb,be; happen; become; fit,4
+መለካት,verb,measure,1
+መለየት,verb,sort; separate,2
+መላክ,verb,send,1
+መልበስ,verb,dress; wear,2
+መመለስ,verb,answer; return,2
+መመሳሰል,verb,match,1
+መሙላት,verb,fill,1
+መማር,verb,learn,1
+መምረጥ,verb,pick; choose,2
+መምሰል,verb,seem,1
+መምታት,verb,slap; kick,2
+መምጣት,verb,appear; come,2
+መሞከር,verb,test; try,2
+መርሳት,verb,forget,1
+መርገጥ,verb,step,1
+መርጨት,verb,spray; splash,2
+መሮጥ,verb,run; jog,2
+መሰብሰብ,verb,gather; collect,2
+መሳም,verb,kiss,1
+መሳቅ,verb,smile; laugh,2
+መስማት,verb,listen; hear,2
+መስረቅ,verb,steal,1
+መስራት,verb,fix; work; cook; repair; create; make; build,7
+መስቀል,verb,hang,1
+መስበር,verb,break; snap,2
+መስገድ,verb,bow,1
+መስጠት,verb,give; offer,2
+መሸነፍ,verb,lose,1
+መሸከም,verb,carry,1
+መሸጥ,verb,sell,1
+መሸፈን,verb,cover,1
+መሽቀዳደም,verb,race,1
+መሽከርከር,verb,spin,1
+መቀለድ,verb,joke,1
+መቀላቀል,verb,mix,1
+መቀመጥ,verb,sit,1
+መቀበል,verb,accept,1
+መቀባት,verb,paint; spread,2
+መቀየር,verb,change; replace,2
+መቁረጥ,verb,cut,1
+መቁጠር,verb,count,1
+መቅለጥ,verb,melt,1
+መቅመስ,verb,taste,1
+መቅበር,verb,bury,1
+መቅደድ,verb,tear,1
+መቅዳት,verb,pour,1
+መቅጣት,verb,punish,1
+መቆለፍ,verb,lock,1
+መቆም,verb,stand; stop,2
+መቆንጠጥ,verb,pinch,1
+መቆየት,verb,stay,1
+መበላሸት,verb,spoil,1
+መበስበስ,verb,rot,1
+መበተን,verb,scatter,1
+መብላት,verb,eat,1
+መብረር,verb,fly,1
+መተኛት,verb,nap; sleep,2
+መተኮስ,verb,shoot,1
+መተው,verb,quit; ignore; let,3
+መታጠብ,verb,bathe,1
+መቸኮል,verb,rush; hurry,2
+መነሳት,verb,wake; rise,2
+መነቅነቅ,verb,shake,1
+መናፈቅ,verb,miss,1
+መንሸራተት,verb,slide; slip,2
+መንቀሳቀስ,verb,move,1
+መንቀጥቀጥ,verb,shiver,1
+መንበርከክ,verb,kneel,1
+መንከር,verb,soak,1
+መንከስ,verb,bite,1
+መንከባለል,verb,roll,1
+መንካት,verb,touch,1
+መንዳት,verb,drive; ride,2
+መንገር,verb,tell,1
+መንጠር,verb,bounce,1
+መኖር,verb,have,1
+መከተል,verb,follow,1
+መኩረፍ,verb,frown,1
+መክተት,verb,pack,1
+መክፈል,verb,split; pay,2
+መክፈት,verb,open; unlock,2
+መወልወል,verb,polish,1
+መወርወር,verb,throw,1
+መወዛወዝ,verb,swing,1
+መዋሸት,verb,lie,1
+መዋኘት,verb,swim,1
+መውሰድ,verb,take,1
+መውደቅ,verb,fall,1
+መውደድ,verb,love,1
+መውጋት,verb,poke,1
+መውጣት,verb,climb,1
+መዘርጋት,verb,stretch,1
+መዝለል,verb,skip; hop; jump,3
+መዝነብ,verb,rain,1
+መዝጋት,verb,close; shut; zip,3
+መዝፈን,verb,sing,1
+መዞር,verb,wander; turn,2
+መያዝ,verb,catch; hold; grab,3
+መደሰት,verb,enjoy,1
+መደበቅ,verb,hide,1
+መደወል,verb,ring,1
+መደገፍ,verb,lean,1
+መዳህ,verb,crawl,1
+መዳን,verb,heal,1
+መድረስ,verb,arrive; reach,2
+መድገም,verb,repeat,1
+መጀመር,verb,start,1
+መገመት,verb,guess,1
+መገናኘት,verb,meet,1
+መጋገር,verb,bake,1
+መግባት,verb,join; enter; understand,3
+መግዛት,verb,buy,1
+መግፋት,verb,push,1
+መጎተት,verb,pull,1
+መጠምዘዝ,verb,twist,1
+መጠቀም,verb,use,1
+መጠቅለል,verb,wrap,1
+መጠበቅ,verb,protect,1
+መጠየቅ,verb,ask; visit,2
+መጠጣት,verb,drink,1
+መጣላት,verb,fight,1
+መጣል,verb,drop,1
+መጥላት,verb,hate,1
+መጥረግ,verb,wipe,1
+መጥራት,verb,invite; call,2
+መጥፋት,verb,disappear,1
+መጨመር,verb,add,1
+መጨረስ,verb,finish,1
+መጨፈር,verb,dance,1
+መጨፈን,verb,blink,1
+መጫን,verb,load,1
+መጫወት,verb,play,1
+መጭመቅ,verb,squeeze,1
+መጮህ,verb,scream; yell; shout; roar,4
+መጸለይ,verb,pray,1
+መጻፍ,verb,write,1
+መፈለግ,verb,want; need; search,3
+መፍቀድ,verb,allow,1
+ማለቅ,verb,end,1
+ማለት,verb,say,1
+ማለፍ,verb,pass,1
+ማልቀስ,verb,cry,1
+ማመስገን,verb,thank,1
+ማመን,verb,believe; trust,2
+ማማሰል,verb,stir,1
+ማምለጥ,verb,escape,1
+ማምጣት,verb,bring,1
+ማረፍ,verb,rest; relax,2
+ማሰር,verb,tie,1
+ማሰብ,verb,think,1
+ማሳመር,verb,decorate,1
+ማሳየት,verb,point; show,2
+ማስቀመጥ,verb,keep; set; lay; put; save,5
+ማስተማር,verb,teach,1
+ማስታወስ,verb,remind; remember,2
+ማስነጠስ,verb,sneeze,1
+ማስደሰት,verb,excite,1
+ማስፈራራት,verb,scare,1
+ማሸት,verb,rub,1
+ማሸነፍ,verb,win,1
+ማሾፍ,verb,tease,1
+ማቀፍ,verb,hug,1
+ማቃጠል,verb,burn,1
+ማቆም,verb,pause; park,2
+ማብላት,verb,feed,1
+ማብራት,verb,shine; glow,2
+ማነስ,verb,shrink,1
+ማንሳት,verb,raise; lift,2
+ማንበብ,verb,read,1
+ማኘክ,verb,chew,1
+ማካፈል,verb,share,1
+ማወቅ,verb,know,1
+ማወዛወዝ,verb,rock,1
+ማውራት,verb,speak; talk,2
+ማውጣት,verb,unpack; remove,2
+ማዘዝ,verb,order,1
+ማዘጋጀት,verb,prepare,1
+ማዛጋት,verb,yawn,1
+ማየት,verb,look; watch; notice; see,4
+ማያያዝ,verb,attach,1
+ማደግ,verb,grow,1
+ማዳን,verb,rescue,1
+ማድረስ,verb,deliver,1
+ማድረቅ,verb,dry,1
+ማድረግ,verb,do,1
+ማገዝ,verb,help,1
+ማግባት,verb,marry,1
+ማግኘት,verb,discover; find; get,3
+ማጠብ,verb,wash,1
+ማጠፍ,verb,fold,1
+ማጥናት,verb,study,1
+ማጨብጨብ,verb,clap,1
+ማጽዳት,verb,clean,1
+ማፍረስ,verb,destroy,1
+ማፍጠጥ,verb,stare,1
+ማፏጨት,verb,whistle,1
+ስም ማውጣት,verb,name,1
+በረዶ መሆን,verb,freeze,1
+ቻው ማለት,verb,wave,1
+አርፎ መቀመጥ,verb,behave,1
+ይቅር ማለት,verb,forgive,1

@@ -42,11 +42,13 @@ data/
   prompts/               Evaluation prompts (24 from the paper, 20 ours)
   annotations/           Task 2 labels (176 rows) and how they were made
   reference/             The paper's own completions and verdicts
+  amharic/               Amharic word list, generation prompt, test-set sources
 src/tinystories_project/
   inference/             Model loading and text generation
   evaluation/            Qualitative (T2), ROUGE (T3), Gemini judge (T4)
   records.py             The JSONL format every task reads and writes
 scripts/                 Run experiments and generate results
+  amharic/               Phase 3: corpus generation, training, evaluation
 results/examples/
   task2/                 Figures 9-11, qualitative results
   task3/                 Figures 14-17, quantitative results
@@ -132,6 +134,35 @@ The validation split and the Figure 15 comparison against real continuations
 are ours, not the paper's.
 
 Tables and figures: `results/examples/task2/` and `results/examples/task3/`.
+
+## Amharic experiments (Phase 3)
+
+A synthetic Amharic TinyStories corpus generated with Gemini, GPT-Neo models (1M,
+3M, 8M) trained on it from scratch and from the English checkpoints, and an
+English baseline of matched size. The code is in `scripts/amharic/`; every script
+explains itself with `--help`. The input files and their sources are described in
+`data/amharic/README.md`.
+
+```bash
+pip install -e ".[training,judge,analysis]"
+cd scripts/amharic
+export DATA=/path/to/data RUNS=/path/to/runs      # working folders, not committed
+A=../../data/amharic
+
+python generate_stories.py --words $A/amharic_wordlist.csv --template $A/generation_prompt.txt \
+    --n 50000 --out $DATA/stories.jsonl                       # needs GEMINI_API_KEY
+python clean_corpus.py $DATA/stories.jsonl --out $DATA/clean
+python train_tokenizer.py --train $DATA/clean/train.txt --valid $DATA/clean/valid.txt \
+    --out $DATA/tokenizers --sizes 4000
+bash run_all.sh                                               # every training run
+python eval_quality.py --runs $RUNS --valid $DATA/clean/valid.jsonl \
+    --train $DATA/clean/train.jsonl --names names.csv --out $RUNS/quality
+python judge_gemini.py $RUNS/quality/completions.jsonl --out $RUNS/quality   # needs GEMINI_API_KEY
+python analyze.py --runs $RUNS                                # statistics and figures
+```
+
+`run_english.sh` builds the English baseline the same way. The human-written
+test set is optional; `extract_stories.py` rebuilds it from the source PDFs.
 
 ## Using your own model
 
