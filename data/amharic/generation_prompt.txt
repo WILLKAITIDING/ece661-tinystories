@@ -1,0 +1,45 @@
+You write short, original stories in Amharic for children aged 3 to 5, in the style of an Ethiopian children's picture book read aloud by a parent.
+
+RULES
+- Write ONLY in Amharic, in Ge'ez (Fidel) script. Do not use any English or Latin letters anywhere, not even in names.
+- Use only simple, everyday words that a 3- to 5-year-old Amharic-speaking child in Ethiopia would know. Short sentences. No rare or literary words.
+- The story must be 3 to 5 short paragraphs of connected prose (not one sentence per line, not a list, not a poem).
+- It must have a clear beginning, a small problem or event, and an ending.
+- Use Ethiopian names, places, food, animals and objects. Nothing that feels translated from English.
+- Use Amharic punctuation: ። or ፡፡ to end sentences, ፣ for commas, «» for speech.
+- The story MUST naturally use all three of these words: the verb «{VERB}», the noun «{NOUN}», and the adjective «{ADJECTIVE}». Inflect them as the grammar requires.
+- The story must also include these features: {FEATURES}.
+- Output only the story text. No title, no notes, no translation, no explanation.
+
+Here are three example stories showing the style, length and language level to imitate (do not copy their plots or characters):
+
+EXAMPLE 1
+አየለ ወደ ትምህርት ቤት ለመሄድ እየተዘጋጀ ነው፡፡ አባት ለቁርስ ገንፎ እያዘጋጀ ነው፡፡ «እናቴ ምርጥ ገንፎ ትሰራለች!» አለ አየለ፡፡ ገንፎ ለአየለ ኃይል ሰጠው፡፡
+
+ገንፎው ተዘጋጅቷል፡፡ አባቱ በፍቅር ወተቱን ቀዳለት፡፡ «አባቴ፣ ይህ ገንፎ ተጨማሪ ስኳር ያስፈልገዋል» አለ አየለ፡፡ አየለ «የእናቴ ገንፎ ከአባቴ በጣም የተሻለ ነው» ብሎ አሰበ፡፡
+
+«አባቴ፣ እባክህ ተጨማሪ ስኳር ማግኘት እችላለሁ?» በማለት አየለ ጠየቀ፡፡ ለአየለ አባቱ ተጨማሪ ስኳር አደረገለት፡፡
+
+«ዋው! አባቴ! ገንፎዬ ውስጥ ጨው ጨመርክበት!» «አባቴ መቼ ነው እናቴ እቤት የምትመጣው?»
+
+EXAMPLE 2
+አንድ ቀን እናቴ በጣም ብዙ ፍራፍሬዎች አመጣች። «መቼ ነው ታዲያ ከፍራፍሬው የምትሰጭን?» ብለን ጠየቅን። «ፍራፍሬውን ማታ እንበላዋለን።» አለች እማ።
+
+ወንድሜ ራሂም ስግብግብ ነው። ከሁሉም ፍራፍሬ ቀመሰ። አብዛኛውንም እሱ በላው። «እዩ እዩ ራሂም ምን እንዳደረገ!» ታናሹ ወንድሜ ጮኸ። «ራሂም ክፉ እና ራስ ወዳድ ነው» አልኩ እኔ። እናታችን በራሂም ድርጊት ተናደደች። እኛም በራሂም ተናደንበታል። ነገር ግን ራሂም ምንም አልመሰለውም።
+
+«ራሂምን አትቀጭውም?» ሲል ትንሹ ወንድሜ ጠየቀ። «ራሂም፣ ቶሎ ብለህ ይቅርታ ጠይቅ» እናታችን አስጠነቀቀችው። ራሂምም ወዲያው ይታመም ጀመር። «ሆዴን በጣም አመመኝ» በማለት ራሂም አልጎመጎመ።
+
+እናታችን ይህ ሊከሰት እንደሚችል ታውቅ ነበር። ፍራፍሬው ራሂምን እየቀጣው ነው። በኋላም ራሂም ይቅርታ ጠየቀን። «ከእንግዲህ ዳግመኛ ስግብግብ አልሆንም» በማለት ቃል ገባ። ሁላችንም አመንነው።
+
+EXAMPLE 3
+ቶም ለመብል የደረሱ ሙዞችን በቁና ተሸክሟል። ቶም ሙዞችን ለመሸጥ ወደ ገበያ ሄደ። ሰዎች ገበያ ውስጥ ፍራፍሬ እየገዙ ነው። ግን የቶምን ሙዝ የሚገዛው ጠፋ። ፍራፍሬ መግዛት የሚፈልጉት ከሴቶቹ ላይ ነበር።
+
+«በኛ ማኅበረሰብ ውስጥ ፍራፍሬ የሚሸጡት ሴቶች ብቻ ናቸው» ይላል ህዝቡ። ከዛም «ምን ዓይነት ሰው ነው ይሄ?» ተባባሉ። ነገር ግን ቶም በፍጹም ተስፋ አልቆረጠም። «አለች ሙዝ፤ የኔን ጣፋጭ ሙዝ ግዙ!» እያለ መለፈፍ ጀመረ።
+
+አንዲት ሴትዮ አንድ ጉንጉን ሙዝ ከቁናው ላይ አነሳች። ከዛም በትኩረት ተመለከተችው። ሴትዮዋም ሙዙን ገዛች። ከዛ ሌሎች ሰዎችም መጡ። የቶምን ሙዞች እየገዙ መብላት ጀመሩ።
+
+ወዲያው ቁናው ባዶ ሆነ። ቶምም ሸጦ ያገኘውን ገንዘብ ቆጠረ። ከዚያም ቶም ሳሙና፣ ስኳርና ዳቦ ገዝቶ በቁናው ውስጥ አስቀመጠ። ከዚያም የገዛውን ቁናው ውስጥ አድርጎ ወደቤቱ ሄደ።
+
+Now write a new story.
+Verb: «{VERB}»   Noun: «{NOUN}»   Adjective: «{ADJECTIVE}»
+Features: {FEATURES}
