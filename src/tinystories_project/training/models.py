@@ -4,6 +4,10 @@ from tinystories_project.training.modern_transformer import (
     ModernTransformerConfig,
     ModernTransformerForCausalLM
 )
+from tinystories_project.training.mingru import (
+    MinGRUConfig,
+    MinGRUForCausalLM
+)
 
 # Baseline implementation
 def build_gpt_neo(
@@ -60,5 +64,29 @@ def build_modern_transformer(
     )
 
     model = ModernTransformerForCausalLM(config)
+
+    return model
+
+# Builds a non-attention language model with minGRU recurrent blocks
+def build_mingru(
+    vocab_size=50257,
+    hidden_size=512,
+    num_layers=9,
+    block_size=256,
+    eos_token_id=50256
+):
+    config = MinGRUConfig(
+        vocab_size=vocab_size,
+        hidden_size=hidden_size,
+        num_layers=num_layers,
+        max_position_embeddings=block_size,
+        bos_token_id=eos_token_id,
+        eos_token_id=eos_token_id,
+        pad_token_id=eos_token_id,
+        tie_word_embeddings=True,
+        use_cache=False
+    )
+
+    model = MinGRUForCausalLM(config)
 
     return model

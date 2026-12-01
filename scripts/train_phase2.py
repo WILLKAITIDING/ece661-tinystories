@@ -19,6 +19,7 @@ from tinystories_project.training.dataset import prepare_datasets
 from tinystories_project.training.models import (
     build_gpt_neo,
     build_modern_transformer,
+    build_mingru,
     count_parameters
 )
 
@@ -101,6 +102,15 @@ def main():
             num_heads=model_config["num_heads"],
             num_kv_heads=model_config["num_kv_heads"],
             intermediate_size=model_config["intermediate_size"],
+            block_size=data_config["block_size"],
+            eos_token_id=tokenizer.eos_token_id
+        )
+
+    elif architecture == "mingru":
+        model = build_mingru(
+            vocab_size=len(tokenizer),
+            hidden_size=model_config["hidden_size"],
+            num_layers=model_config["num_layers"],
             block_size=data_config["block_size"],
             eos_token_id=tokenizer.eos_token_id
         )
