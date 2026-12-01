@@ -6,6 +6,7 @@ Script to run:
 import argparse
 import json
 import math
+import os
 import time
 from pathlib import Path
 
@@ -55,16 +56,18 @@ def main():
     train_config = config["training"]
 
     # Prepare the datasets
-    tokenizer, train_dataset, val_dataset = prepare_datasets(
+    train_dataset, val_dataset, tokenizer = prepare_datasets(
         block_size=data_config["block_size"],
         max_train_stories=data_config["max_train_stories"],
         max_val_stories=data_config["max_val_stories"]
     )
 
+    train_generator = torch.Generator()
     train_loader = create_dataloader(
         train_dataset,
         batch_size=train_config["batch_size"],
-        shuffle=True
+        shuffle=True,
+        generator=train_generator
     )
 
     val_loader = create_dataloader(
@@ -97,70 +100,91 @@ def main():
         weight_decay=train_config["weight_decay"]
     )
 
-    # Train the model and record metrics
+    # Save metadata before training and reject incompatible resumes.
+    checkpoint_path = output_dir / "checkpoint.pt"
+    config_path = output_dir / "config.yaml"
     metrics_path = output_dir / "training_metrics.csv"
-    best_val_loss = float("inf")
+    state = None
+    if checkpoint_path.exists():
+        state = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
+        if state["config"] != config:
+            raise ValueError("Checkpoint configuration differs from requested configuration.")
+    elif metrics_path.exists() or (output_dir / "model").exists():
+        raise RuntimeError("Existing results without a resumable checkpoint; use a new output directory.")
 
-    with open(metrics_path, "w", newline="") as f:
-        writer = csv.writer(f)
-
-        writer.writerow([
-            "epoch",
-            "train_loss",
-            "val_loss",
-            "perplexity",
-            "train_time_seconds"
-        ])
-
-        for epoch in range(train_config["epochs"]):
-            start_time = time.time()
-
-            train_loss = train_one_epoch(
-                model, train_loader, optimizer, device
-            )
-
-            train_time = time.time() - start_time
-
-            val_loss = evaluate(
-                model, val_loader, device
-            )
-
-            perplexity = math.exp(val_loss)
-
-            writer.writerow([
-                epoch + 1,
-                train_loss,
-                val_loss,
-                perplexity,
-                train_time
-            ])
-
-            f.flush()
-
-            print(
-                f"Epoch {epoch + 1}: "
-                f"Train loss={train_loss:.4f}, "
-                f"Val loss={val_loss:.4f}, "
-                f"Perplexity={perplexity:.4f}, "
-                f"Time={train_time:.2f}s",
-                flush=True
-            )
-
-            if val_loss < best_val_loss:
-                best_val_loss = val_loss
-
-                model.save_pretrained(output_dir / "model")
-                tokenizer.save_pretrained(output_dir / "model")
-
-                print("Saved best model.", flush=True)
-
-
-    # Save the experiment metadata
+    with open(config_path, "w") as f:
+        yaml.safe_dump(config, f)
     with open(output_dir / "parameter_counts.json", "w") as f:
         json.dump(parameter_counts, f, indent=4)
 
-    with open(output_dir / "config.yaml", "w") as f:
-        yaml.safe_dump(config, f)
+    rows = []
+    best_val_loss = float("inf")
+    first_epoch, first_batch, partial_loss, elapsed = 0, 0, 0.0, 0.0
+    if state is not None:
+        model.load_state_dict(state["model"])
+        optimizer.load_state_dict(state["optimizer"])
+        first_epoch, first_batch = state["epoch"], state["batch"]
+        partial_loss, elapsed = state["loss_sum"], state["elapsed"]
+        best_val_loss, rows = state["best_val_loss"], state["rows"]
+        torch.set_rng_state(state["cpu_rng"])
+        if device.type == "cuda" and state["cuda_rng"] is not None:
+            torch.cuda.set_rng_state_all(state["cuda_rng"])
+        print(f"Resuming epoch {first_epoch + 1}, after batch {first_batch}", flush=True)
+
+    def save_checkpoint(epoch, batch, loss_sum, elapsed):
+        temp = checkpoint_path.with_suffix(".tmp")
+        torch.save({
+            "config": config, "model": model.state_dict(),
+            "optimizer": optimizer.state_dict(), "epoch": epoch,
+            "batch": batch, "loss_sum": loss_sum, "elapsed": elapsed,
+            "best_val_loss": best_val_loss, "rows": rows,
+            "cpu_rng": torch.get_rng_state(),
+            "cuda_rng": torch.cuda.get_rng_state_all() if device.type == "cuda" else None,
+        }, temp)
+        os.replace(temp, checkpoint_path)
+
+    def write_metrics():
+        temp = metrics_path.with_suffix(".tmp")
+        with open(temp, "w", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow(["epoch", "train_loss", "val_loss", "perplexity", "train_time_seconds"])
+            writer.writerows(rows)
+        os.replace(temp, metrics_path)
+
+    write_metrics()
+    for epoch in range(first_epoch, train_config["epochs"]):
+        # Recreate the same shuffled order when resuming this epoch.
+        train_generator.manual_seed(config["seed"] + epoch)
+        start_batch = first_batch if epoch == first_epoch else 0
+        loss_sum = partial_loss if epoch == first_epoch else 0.0
+        prior_time = elapsed if epoch == first_epoch else 0.0
+        start_time = time.time()
+
+        def checkpoint_batch(batch, running_loss):
+            if batch % 1000 == 0:
+                save_checkpoint(epoch, batch, running_loss, prior_time + time.time() - start_time)
+                print(f"Saved checkpoint at batch {batch}.", flush=True)
+
+        train_loss = train_one_epoch(
+            model, train_loader, optimizer, device,
+            epoch=epoch + 1, epochs=train_config["epochs"],
+            start_batch=start_batch, total_loss=loss_sum,
+            checkpoint_callback=checkpoint_batch,
+        )
+        train_time = prior_time + time.time() - start_time
+        val_loss = evaluate(model, val_loader, device)
+        perplexity = math.exp(val_loss)
+        rows.append([epoch + 1, train_loss, val_loss, perplexity, train_time])
+        print(f"Epoch {epoch + 1}: Train loss={train_loss:.4f}, "
+              f"Val loss={val_loss:.4f}, Perplexity={perplexity:.4f}, "
+              f"Time={train_time:.2f}s", flush=True)
+        if val_loss < best_val_loss:
+            best_val_loss = val_loss
+            model.save_pretrained(output_dir / "model")
+            tokenizer.save_pretrained(output_dir / "model")
+            print("Saved best model.", flush=True)
+        save_checkpoint(epoch + 1, 0, 0.0, 0.0)
+        write_metrics()
 
     print("Training complete.")
 
