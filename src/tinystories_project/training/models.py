@@ -1,7 +1,11 @@
 from transformers import GPTNeoConfig, GPTNeoForCausalLM
 from tinystories_project.inference.loader import count_parameters
+from tinystories_project.training.modern_transformer import (
+    ModernTransformerConfig,
+    ModernTransformerForCausalLM
+)
 
-
+# Baseline implementation
 def build_gpt_neo(
     vocab_size=50257,
     hidden_size=256,
@@ -26,5 +30,35 @@ def build_gpt_neo(
     )
 
     model = GPTNeoForCausalLM(config)
+
+    return model
+
+# Builds a modernized transformer with RoPE, RMSNorm, GEGLU, and grouped-query attention
+def build_modern_transformer(
+    vocab_size=50257,
+    hidden_size=256,
+    num_layers=6,
+    num_heads=4,
+    num_kv_heads=2,
+    intermediate_size=768,
+    block_size=256,
+    eos_token_id=50256
+):
+    config = ModernTransformerConfig(
+        vocab_size=vocab_size,
+        hidden_size=hidden_size,
+        num_layers=num_layers,
+        num_heads=num_heads,
+        num_kv_heads=num_kv_heads,
+        intermediate_size=intermediate_size,
+        max_position_embeddings=block_size,
+        bos_token_id=eos_token_id,
+        eos_token_id=eos_token_id,
+        pad_token_id=eos_token_id,
+        tie_word_embeddings=True,
+        use_cache=False
+    )
+
+    model = ModernTransformerForCausalLM(config)
 
     return model

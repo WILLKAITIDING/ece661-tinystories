@@ -18,6 +18,7 @@ from tinystories_project.training.dataset import prepare_datasets
 
 from tinystories_project.training.models import (
     build_gpt_neo,
+    build_modern_transformer,
     count_parameters
 )
 
@@ -79,15 +80,33 @@ def main():
     print(f"Training blocks: {len(train_dataset)}")
     print(f"Validation blocks: {len(val_dataset)}")
 
-    # Build the model and optimizer
-    model = build_gpt_neo(
-        vocab_size=len(tokenizer),
-        hidden_size=model_config["hidden_size"],
-        num_layers=model_config["num_layers"],
-        num_heads=model_config["num_heads"],
-        block_size=data_config["block_size"],
-        eos_token_id=tokenizer.eos_token_id
-    )
+    # Select and build the model (specified in the config) and optimizer
+    architecture = model_config["architecture"]
+    
+    if architecture == "gpt_neo":
+        model = build_gpt_neo(
+            vocab_size=len(tokenizer),
+            hidden_size=model_config["hidden_size"],
+            num_layers=model_config["num_layers"],
+            num_heads=model_config["num_heads"],
+            block_size=data_config["block_size"],
+            eos_token_id=tokenizer.eos_token_id
+        )
+    
+    elif architecture == "modern_transformer":
+        model = build_modern_transformer(
+            vocab_size=len(tokenizer),
+            hidden_size=model_config["hidden_size"],
+            num_layers=model_config["num_layers"],
+            num_heads=model_config["num_heads"],
+            num_kv_heads=model_config["num_kv_heads"],
+            intermediate_size=model_config["intermediate_size"],
+            block_size=data_config["block_size"],
+            eos_token_id=tokenizer.eos_token_id
+        )
+    
+    else:
+        raise ValueError(f"Unsupported architecture: {architecture}")
 
     model = model.to(device)
 
