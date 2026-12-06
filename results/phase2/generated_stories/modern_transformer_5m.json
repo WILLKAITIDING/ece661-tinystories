@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She loved to play in the woods and feel the sun on her face. One day, she met a boy named Jack.\n\n\"Hi, Jack!\" she said.\n\n\"Hi, I'm Lily. I'm happy to play!\" Jack said.\n\n\"Wow, that's fun. Can I play with you?\"\n\n\"Sure, Jack! Let's play together!\" Lily said.\n\nJack went to play with Lily. They had lots of fun with the new toys and made a new friend. From that day on, Lily and Jack always played together and had lots of fun. The end.",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 127,
+        "finish_reason": "eos",
+        "full_text": "Once upon a time, there was a little girl named Lily. She loved to play in the woods and feel the sun on her face. One day, she met a boy named Jack.\n\n\"Hi, Jack!\" she said.\n\n\"Hi, I'm Lily. I'm happy to play!\" Jack said.\n\n\"Wow, that's fun. Can I play with you?\"\n\n\"Sure, Jack! Let's play together!\" Lily said.\n\nJack went to play with Lily. They had lots of fun with the new toys and made a new friend. From that day on, Lily and Jack always played together and had lots of fun. The end."
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He was curious and wanted to see what was inside. He opened it and inside was a magical key. He thought that maybe it would be magic. He decided to take the key and unlock the door. \n\nHe opened the door and found a magical door. The little boy thought he could open the door, so he opened the door. Inside, there was a magical door. The door opened and the little boy opened it.\n\nInside the cave was a magical room filled with stories and pictures. The little boy was so happy that he had seen such a magical room! He knew that the door would protect him.",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 127,
+        "finish_reason": "eos",
+        "full_text": "One day, a little boy found a mysterious box. He was curious and wanted to see what was inside. He opened it and inside was a magical key. He thought that maybe it would be magic. He decided to take the key and unlock the door. \n\nHe opened the door and found a magical door. The little boy thought he could open the door, so he opened the door. Inside, there was a magical door. The door opened and the little boy opened it.\n\nInside the cave was a magical room filled with stories and pictures. The little boy was so happy that he had seen such a magical room! He knew that the door would protect him."
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " He looked around for a way to dry himself off, but he couldn't find anything. Then he saw a big tree with lots of leaves in it. Tom had an idea and started to pick the leaves.\n\nWhen he was done, he found a warm, wet frog. Tom laughed and picked the leaves up with his hands. He watched them fall and sparkle in the sunlight. Then, it floated up high into the sky. Tom felt happy and proud. He knew that his mom would always take care of him when he was playing.",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 111,
+        "finish_reason": "eos",
+        "full_text": "Tom wanted to play outside, but it was raining. He looked around for a way to dry himself off, but he couldn't find anything. Then he saw a big tree with lots of leaves in it. Tom had an idea and started to pick the leaves.\n\nWhen he was done, he found a warm, wet frog. Tom laughed and picked the leaves up with his hands. He watched them fall and sparkle in the sunlight. Then, it floated up high into the sky. Tom felt happy and proud. He knew that his mom would always take care of him when he was playing."
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max woke up and woke up early. He was very hungry and had eaten too much meat. He felt sad for Max.\n\nMax decided to be friends with Lucy. They played together and had lots of fun. Max's friends were happy too. They all got his own yummy food. When they had finished eating, Max went back to sleep. The day was over, and Max could not play anymore.",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 84,
+        "finish_reason": "eos",
+        "full_text": "Lucy had a dog named Max. One morning, Max woke up and woke up early. He was very hungry and had eaten too much meat. He felt sad for Max.\n\nMax decided to be friends with Lucy. They played together and had lots of fun. Max's friends were happy too. They all got his own yummy food. When they had finished eating, Max went back to sleep. The day was over, and Max could not play anymore."
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had a big net and wanted to take it home. The bird asked the net to get water, but the net was too big. The bird was sad and could not fly away. The bird tried to help the bird, but it was too late. The bird flew away, and the net flew away. The bird was sad and hurt. The bird learned that it could not get the bird out of the net and needed help.",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 89,
+        "finish_reason": "eos",
+        "full_text": "There was a little bird who was afraid to fly. The bird had a big net and wanted to take it home. The bird asked the net to get water, but the net was too big. The bird was sad and could not fly away. The bird tried to help the bird, but it was too late. The bird flew away, and the net flew away. The bird was sad and hurt. The bird learned that it could not get the bird out of the net and needed help."
+    }
+]

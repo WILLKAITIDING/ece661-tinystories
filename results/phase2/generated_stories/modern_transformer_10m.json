@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She loved to play in the woods, but her mom would always warned her to not go too far from the woods. Lily listened to her mom and knew she could not go in yet.\n\nOne day, Lily saw a big wolf walking by her house. She was scared and didn't know what to do. Her mom told her to hold on tight to her chest so she could make the wolf go away. Lily was scared and held on tight.\n\nAs they walked deeper into the woods, Lily saw a tree that was very tall. She told her mom that the wolf was not so harsh and dangerous. Her mom explained that they should stay away from dogs and never go into caves without permission. Lily learned a valuable lesson that day",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Once upon a time, there was a little girl named Lily. She loved to play in the woods, but her mom would always warned her to not go too far from the woods. Lily listened to her mom and knew she could not go in yet.\n\nOne day, Lily saw a big wolf walking by her house. She was scared and didn't know what to do. Her mom told her to hold on tight to her chest so she could make the wolf go away. Lily was scared and held on tight.\n\nAs they walked deeper into the woods, Lily saw a tree that was very tall. She told her mom that the wolf was not so harsh and dangerous. Her mom explained that they should stay away from dogs and never go into caves without permission. Lily learned a valuable lesson that day"
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He was curious and wanted to see what was inside. He opened it and inside was a big map. He thought that maybe there was something special inside the map.\n\nThe boy was curious and touched the map carefully. As he did, the map began to make a loud noise. The boy was startled and started to run away. But he couldn't keep up with the map.\n\nSuddenly, something amazing happened. A voice came from above and said, \"You are going to be so careful with the map! It looks like the boy had seen something so strange and valuable. What are you doing with it?\"\n\nThe boy was confused. He had never seen this sign before. He shook the map again and decided to keep",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "One day, a little boy found a mysterious box. He was curious and wanted to see what was inside. He opened it and inside was a big map. He thought that maybe there was something special inside the map.\n\nThe boy was curious and touched the map carefully. As he did, the map began to make a loud noise. The boy was startled and started to run away. But he couldn't keep up with the map.\n\nSuddenly, something amazing happened. A voice came from above and said, \"You are going to be so careful with the map! It looks like the boy had seen something so strange and valuable. What are you doing with it?\"\n\nThe boy was confused. He had never seen this sign before. He shook the map again and decided to keep"
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " Mom said it was raining, so they had to be dry. The raindrops made the flowers and the grass wet. They made the rain even more fun. \n\nMom said it was time for a big shower and a shower. She told them it was fun and they could have fun. The wet snow was so happy and splashed in the shower.\n\nMommy said they had to stay dry. They went back outside and played in the sunshine. They jumped in the soft grass and had lots of fun. \n\nWhen they got back inside, they hugged each other and promised to always be dry. They went inside to have hot chocolate and had a good time.",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 139,
+        "finish_reason": "eos",
+        "full_text": "Tom wanted to play outside, but it was raining. Mom said it was raining, so they had to be dry. The raindrops made the flowers and the grass wet. They made the rain even more fun. \n\nMom said it was time for a big shower and a shower. She told them it was fun and they could have fun. The wet snow was so happy and splashed in the shower.\n\nMommy said they had to stay dry. They went back outside and played in the sunshine. They jumped in the soft grass and had lots of fun. \n\nWhen they got back inside, they hugged each other and promised to always be dry. They went inside to have hot chocolate and had a good time."
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max asked his friend, a little boy named Timmy, to come and have breakfast. Lucy was so happy to have her dog, she hugged him. Max wagged his tail and said, \"Thank you, Lucy!\" \n\nBut then, they heard a loud noise. It was a bird singing! The birds said, \"I'm scared, can you help us?\" Max said, \"Yes, I'm strong, I can lift you up!\" The birds made a gentle sound and ate Lily's toast. Lily smiled and said, \"Don't worry, Max! You are strong.\" Max barked happily and went back to sleep.",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 131,
+        "finish_reason": "eos",
+        "full_text": "Lucy had a dog named Max. One morning, Max asked his friend, a little boy named Timmy, to come and have breakfast. Lucy was so happy to have her dog, she hugged him. Max wagged his tail and said, \"Thank you, Lucy!\" \n\nBut then, they heard a loud noise. It was a bird singing! The birds said, \"I'm scared, can you help us?\" Max said, \"Yes, I'm strong, I can lift you up!\" The birds made a gentle sound and ate Lily's toast. Lily smiled and said, \"Don't worry, Max! You are strong.\" Max barked happily and went back to sleep."
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had a problem and didn't want to fly, so it flew away.\n\nThe little bird felt sad and helpless. It didn't know how to fly or how to fly. It started to tremble and wobble, but then a friendly voice came out from the sky. \"Don't worry, little bird! We'll help you fly!\" the voice said.\n\nThe little bird was surprised and scared, but it flew around the bird and tried to flap its wings. Just as it was do this, the voice spoke to the little bird and asked if it wanted to fly. \n\nThe little bird was scared but the voice said yes. The bird flew around and around, looking up at the sky. It",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "There was a little bird who was afraid to fly. The bird had a problem and didn't want to fly, so it flew away.\n\nThe little bird felt sad and helpless. It didn't know how to fly or how to fly. It started to tremble and wobble, but then a friendly voice came out from the sky. \"Don't worry, little bird! We'll help you fly!\" the voice said.\n\nThe little bird was surprised and scared, but it flew around the bird and tried to flap its wings. Just as it was do this, the voice spoke to the little bird and asked if it wanted to fly. \n\nThe little bird was scared but the voice said yes. The bird flew around and around, looking up at the sky. It"
+    }
+]

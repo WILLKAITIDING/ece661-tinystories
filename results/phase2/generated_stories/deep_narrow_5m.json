@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She was playing in the park with her friends. Suddenly, her mommy called her for lunch.\n\nLily said, \"Mommy, can you please be a bit longer?\"\n\nMommy said, \"Yes, I can be a good helper too.\"\n\nLily felt happy and excited. She played with her toys and ran around her room, but later, she saw a big, scary wolf in the park. She was scared and didn't know what to do.\n\nLily ran to her mommy and said, \"Mommy, the wolf won't hurt you. He just wanted to eat me.\"\n\nMommy replied, \"Don't worry, Lily. Let's take him to the doctor",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Once upon a time, there was a little girl named Lily. She was playing in the park with her friends. Suddenly, her mommy called her for lunch.\n\nLily said, \"Mommy, can you please be a bit longer?\"\n\nMommy said, \"Yes, I can be a good helper too.\"\n\nLily felt happy and excited. She played with her toys and ran around her room, but later, she saw a big, scary wolf in the park. She was scared and didn't know what to do.\n\nLily ran to her mommy and said, \"Mommy, the wolf won't hurt you. He just wanted to eat me.\"\n\nMommy replied, \"Don't worry, Lily. Let's take him to the doctor"
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He couldn't believe his eyes! He asked, \"What do you have in it?\"\n\nThe curious little boy was so excited he jumped up and down with joy. He couldn't believe his eyes and he couldn't believe it. He decided to open the box. Inside, there was a surprise! A big box filled with toys. The little boy was so happy and he wanted to use the box.\n\nThe young boy went to show his friends the toys. He was so excited to share them with his friends. The friends said he wanted to share them and share it with everyone. The little boy was so excited he couldn't help but smile.\n\nThe mysterious boy shared his secret with everyone and everyone was so happy.",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "One day, a little boy found a mysterious box. He couldn't believe his eyes! He asked, \"What do you have in it?\"\n\nThe curious little boy was so excited he jumped up and down with joy. He couldn't believe his eyes and he couldn't believe it. He decided to open the box. Inside, there was a surprise! A big box filled with toys. The little boy was so happy and he wanted to use the box.\n\nThe young boy went to show his friends the toys. He was so excited to share them with his friends. The friends said he wanted to share them and share it with everyone. The little boy was so excited he couldn't help but smile.\n\nThe mysterious boy shared his secret with everyone and everyone was so happy."
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " He saw a big cloud in the sky. He asked his mom, \"Mom, how can I play?\"\n\nHis mom said, \"I want to play outside, but you can play outside instead. It will be a fun game.\"\n\nSo, the little boy put on his rain boots and pretended they were in the rain. He imagined his rain got soaked in the rain. But then, something bad happened. A bad storm came. The little boy was scared, but his mom said, \"We should not play outside. We should stay inside and be safe.\"\n\nThe little boy watched as his mom got her a big umbrella. He took out his umbrella and played with it all day long. The wind stopped shivering",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Tom wanted to play outside, but it was raining. He saw a big cloud in the sky. He asked his mom, \"Mom, how can I play?\"\n\nHis mom said, \"I want to play outside, but you can play outside instead. It will be a fun game.\"\n\nSo, the little boy put on his rain boots and pretended they were in the rain. He imagined his rain got soaked in the rain. But then, something bad happened. A bad storm came. The little boy was scared, but his mom said, \"We should not play outside. We should stay inside and be safe.\"\n\nThe little boy watched as his mom got her a big umbrella. He took out his umbrella and played with it all day long. The wind stopped shivering"
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max saw a big cat on the ground. Max barked and ran away. Max chased the cat, but the cat was not fast. Max was too fast!\n\nMax saw Max struggling and asked, \"What's wrong?\" The cat replied, \"I lost my friend, Max.\" Max said, \"Don't worry, we will find your friend.\" He took Max to the tree and found Max's friend.\n\nMax was so happy to have a new friend. Max and Max played together happily and had lots of fun. They played and did not run or hide. Max and Max were the best of friends.",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 127,
+        "finish_reason": "eos",
+        "full_text": "Lucy had a dog named Max. One morning, Max saw a big cat on the ground. Max barked and ran away. Max chased the cat, but the cat was not fast. Max was too fast!\n\nMax saw Max struggling and asked, \"What's wrong?\" The cat replied, \"I lost my friend, Max.\" Max said, \"Don't worry, we will find your friend.\" He took Max to the tree and found Max's friend.\n\nMax was so happy to have a new friend. Max and Max played together happily and had lots of fun. They played and did not run or hide. Max and Max were the best of friends."
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had a bad branch that hurt the bird's leg. The bird tried to help it, but it was no use it to fly away. The bird was sad and wanted to leave the bird alone.\n\nSuddenly, a big, mean cat appeared. The cat saw the bird and knew it was not welcome to fly away. The bird told the bird that it was still scared and alone. The bird said, \"Don't worry, we can unite with us. We can make our friends happy.\" So, they united together and the bird found the bird's home. The bird was no longer scared of the bird and could fly back home.",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 132,
+        "finish_reason": "eos",
+        "full_text": "There was a little bird who was afraid to fly. The bird had a bad branch that hurt the bird's leg. The bird tried to help it, but it was no use it to fly away. The bird was sad and wanted to leave the bird alone.\n\nSuddenly, a big, mean cat appeared. The cat saw the bird and knew it was not welcome to fly away. The bird told the bird that it was still scared and alone. The bird said, \"Don't worry, we can unite with us. We can make our friends happy.\" So, they united together and the bird found the bird's home. The bird was no longer scared of the bird and could fly back home."
+    }
+]

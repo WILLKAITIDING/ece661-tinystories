@@ -1,0 +1,16 @@
+data:
+  block_size: 256
+  max_train_stories: 100000
+  max_val_stories: 2000
+model:
+  architecture: mingru
+  hidden_size: 512
+  num_layers: 9
+output_dir: /content/drive/MyDrive/ECE661_Phase2/mingru_5m
+run_name: mingru_5m
+seed: 42
+training:
+  batch_size: 8
+  epochs: 3
+  learning_rate: 0.0003
+  weight_decay: 0.01

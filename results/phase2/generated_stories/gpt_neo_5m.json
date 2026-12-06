@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She was only three-years-old and had curly blonde hair. Lily loved to play outside with her friends every day. One day, Lily and her friends wanted to go on a ride in the car. They asked their moms for help and their moms for their fun ride.\n\nAt the park, Lily's friends played hide and seek with Lily. They had so much fun together. When it was time for them to go home, Lily was so happy that she could play with her friends. They took a big ride and went for a walk. They played hide and seek and had lots of fun.\n\nAfter a while, they went home and Lily was tired from all the fun they had. She couldn't wait to go back",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Once upon a time, there was a little girl named Lily. She was only three-years-old and had curly blonde hair. Lily loved to play outside with her friends every day. One day, Lily and her friends wanted to go on a ride in the car. They asked their moms for help and their moms for their fun ride.\n\nAt the park, Lily's friends played hide and seek with Lily. They had so much fun together. When it was time for them to go home, Lily was so happy that she could play with her friends. They took a big ride and went for a walk. They played hide and seek and had lots of fun.\n\nAfter a while, they went home and Lily was tired from all the fun they had. She couldn't wait to go back"
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He was curious and wanted to see what was inside. He opened it and it was very dark inside. He thought that maybe he would find something very special and keep it as a treasure. \nHe asked his mom to help him open the box. Together, they opened the box and found something shiny! It was the gold chest! The little boy was so happy that he could open the box and find something amazing. He ran and ran until he found something amazing. It was a shiny new treasure! \n\nHe was so happy that he had seen something so cool and it looked like an incredible treasure. He was so excited and couldn't wait to show off his gold treasure! He ran home to show his mom and dad, who",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "One day, a little boy found a mysterious box. He was curious and wanted to see what was inside. He opened it and it was very dark inside. He thought that maybe he would find something very special and keep it as a treasure. \nHe asked his mom to help him open the box. Together, they opened the box and found something shiny! It was the gold chest! The little boy was so happy that he could open the box and find something amazing. He ran and ran until he found something amazing. It was a shiny new treasure! \n\nHe was so happy that he had seen something so cool and it looked like an incredible treasure. He was so excited and couldn't wait to show off his gold treasure! He ran home to show his mom and dad, who"
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " He saw a big puddle of water near the puddle. The rain was coming down from the puddle. He was scared of the rain, but he wanted to find a dry blanket.\n\n\"Mom, can I make a dry blanket for me?\" he asked.\n\n\"No, Tom, you need to listen to me.\"\n\nTommy did not want to go outside. He loved the dry blanket and he wanted to play with it. He started to scream louder and louder.\n\n\"Stop, Tommy, that's not fun. That's not fun. The rain is fun.\" He slammed the door with a heavy thudged and pushed his mom.\n\n\"Tom, you were trying to stay outside",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Tom wanted to play outside, but it was raining. He saw a big puddle of water near the puddle. The rain was coming down from the puddle. He was scared of the rain, but he wanted to find a dry blanket.\n\n\"Mom, can I make a dry blanket for me?\" he asked.\n\n\"No, Tom, you need to listen to me.\"\n\nTommy did not want to go outside. He loved the dry blanket and he wanted to play with it. He started to scream louder and louder.\n\n\"Stop, Tommy, that's not fun. That's not fun. The rain is fun.\" He slammed the door with a heavy thudged and pushed his mom.\n\n\"Tom, you were trying to stay outside"
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max's owner gave her a package in her car. The package was open, but Max did not have one for free. Lucy wanted the package, but Max was very busy. So, Max tried to take the package with him.\n\nMax was very patient, but he didn't want to share. Lucy felt sad. Max got sad and started to cry. Lucy felt bad for Max. She decided to give Max the package. She hugged him and promised to be more careful with him. Max felt happy too and the package was fixed.\n\nFrom that day on, Max and Lucy were good friends. They played together all day long. Lucy loved Max and her family. They always had fun playing with Max, and Max was grateful",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Lucy had a dog named Max. One morning, Max's owner gave her a package in her car. The package was open, but Max did not have one for free. Lucy wanted the package, but Max was very busy. So, Max tried to take the package with him.\n\nMax was very patient, but he didn't want to share. Lucy felt sad. Max got sad and started to cry. Lucy felt bad for Max. She decided to give Max the package. She hugged him and promised to be more careful with him. Max felt happy too and the package was fixed.\n\nFrom that day on, Max and Lucy were good friends. They played together all day long. Lucy loved Max and her family. They always had fun playing with Max, and Max was grateful"
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had lost its home and wanted to find it for the world. One day, it saw a bird fly through the sky and see the world below. The bird told the bird to fly away. The bird flew down the trees and watched the world below. The bird flew and flew until it saw its friends. They played together and had fun. From that day on, the bird and the bird were always happy and safe.",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 87,
+        "finish_reason": "eos",
+        "full_text": "There was a little bird who was afraid to fly. The bird had lost its home and wanted to find it for the world. One day, it saw a bird fly through the sky and see the world below. The bird told the bird to fly away. The bird flew down the trees and watched the world below. The bird flew and flew until it saw its friends. They played together and had fun. From that day on, the bird and the bird were always happy and safe."
+    }
+]

@@ -1,0 +1,19 @@
+data:
+  block_size: 256
+  max_train_stories: 100000
+  max_val_stories: 2000
+model:
+  architecture: modern_transformer
+  hidden_size: 256
+  intermediate_size: 768
+  num_heads: 4
+  num_kv_heads: 2
+  num_layers: 12
+output_dir: /content/drive/MyDrive/ECE661_Phase2/modern_transformer_10m
+run_name: modern_transformer_10m
+seed: 42
+training:
+  batch_size: 8
+  epochs: 3
+  learning_rate: 0.0003
+  weight_decay: 0.01

@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She was playing in the park with her friends. Suddenly, her mom asked her to clean up her toys. Lily didn't want to, but she knew her mom was right.\n\nAfter she finished, Lily's mom gave her a treat. It was so tasty that Lily wanted more and more, so she picked it up. But her mom told her to be careful and not pick too many things. She said that she had to listen to her mom.\n\nLily started to put on her best shoes, so she kept cleaning her toys. She made sure to take a little while she was cleaning up her toys. After a while, Lily's mom told her to clean up her toys. From that day on, Lily always put",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Once upon a time, there was a little girl named Lily. She was playing in the park with her friends. Suddenly, her mom asked her to clean up her toys. Lily didn't want to, but she knew her mom was right.\n\nAfter she finished, Lily's mom gave her a treat. It was so tasty that Lily wanted more and more, so she picked it up. But her mom told her to be careful and not pick too many things. She said that she had to listen to her mom.\n\nLily started to put on her best shoes, so she kept cleaning her toys. She made sure to take a little while she was cleaning up her toys. After a while, Lily's mom told her to clean up her toys. From that day on, Lily always put"
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He was curious and so he touched it. The box had a strange mystery inside. The little boy was curious and wanted to see what it was. He poked it with his fingers and then he made a big snap. A tiny fish popped out.\n\nThe little boy was so happy and he started to stroke the bubble. He was amazed by what it felt. The fish tickled his nose and seemed to like it was laughing.\n\nThe boy went back to his box, happy and full. He felt proud that the mysterious fish could see the big fish eat. He smiled at the fish and kept poking him. Then he opened the box and smiled.\n\nThe boy was so happy to have made a mystery and he was glad",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "One day, a little boy found a mysterious box. He was curious and so he touched it. The box had a strange mystery inside. The little boy was curious and wanted to see what it was. He poked it with his fingers and then he made a big snap. A tiny fish popped out.\n\nThe little boy was so happy and he started to stroke the bubble. He was amazed by what it felt. The fish tickled his nose and seemed to like it was laughing.\n\nThe boy went back to his box, happy and full. He felt proud that the mysterious fish could see the big fish eat. He smiled at the fish and kept poking him. Then he opened the box and smiled.\n\nThe boy was so happy to have made a mystery and he was glad"
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " His mommy told him to stay inside, but he didn't listen. He just kept thinking and thinking, trying.\n\nOne day, Tom had an idea. He decided to make some rice. He put the rice in the pot, so he worked! He watered it every day, and watched the rice and waited patiently.\n\nFinally, his mommy came back in the kitchen. She watched over the rice until it was all gone. Then she gave Tom a big hug, and said, \"We will always remember our day!\"",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 110,
+        "finish_reason": "eos",
+        "full_text": "Tom wanted to play outside, but it was raining. His mommy told him to stay inside, but he didn't listen. He just kept thinking and thinking, trying.\n\nOne day, Tom had an idea. He decided to make some rice. He put the rice in the pot, so he worked! He watered it every day, and watched the rice and waited patiently.\n\nFinally, his mommy came back in the kitchen. She watched over the rice until it was all gone. Then she gave Tom a big hug, and said, \"We will always remember our day!\""
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max asked his owner, \"Do you want to go to the park and play with me?\" \n\nLucy was very excited and said, \"Yes, please!\"\n\nMax and Lucy jumped and started to play. They ran and laughed and had so much fun that they forgot they were having so much fun playing. Max barked happily and the two dogs played together until the sun went down. \n\nAfter that, they hugged each other goodbye and thanked each other for playing with him. \n\nFrom that day on, whenever Lucy came back to the park, she always remembered to behave.",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 124,
+        "finish_reason": "eos",
+        "full_text": "Lucy had a dog named Max. One morning, Max asked his owner, \"Do you want to go to the park and play with me?\" \n\nLucy was very excited and said, \"Yes, please!\"\n\nMax and Lucy jumped and started to play. They ran and laughed and had so much fun that they forgot they were having so much fun playing. Max barked happily and the two dogs played together until the sun went down. \n\nAfter that, they hugged each other goodbye and thanked each other for playing with him. \n\nFrom that day on, whenever Lucy came back to the park, she always remembered to behave."
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had a bad idea. He asked his friends for help. Together, they had a plan. They used a stick to stick the bird. The bird was very happy and could fly. The bird and his friends lived happily ever after.",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 49,
+        "finish_reason": "eos",
+        "full_text": "There was a little bird who was afraid to fly. The bird had a bad idea. He asked his friends for help. Together, they had a plan. They used a stick to stick the bird. The bird was very happy and could fly. The bird and his friends lived happily ever after."
+    }
+]
