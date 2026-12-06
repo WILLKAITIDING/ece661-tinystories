@@ -1,0 +1,57 @@
+HUMAN RATINGS: checks on the table in stats.txt  (computed 6 December 2026 from the files in human_ratings/)
+
+Rated sheet: 50 items = 10 openings x 5 systems (reference, am_3M_scratch, am_3M_transfer, am_8M_scratch, am_8M_transfer).
+Raters: B1 rated all 50; R3, R4, R5, R6 rated stories 1-25 (R4 also story 26). Scores are 1-5.
+
+WHY THE TABLE IN stats.txt NEEDS CARE
+Systems among stories 1-25 (the ones with five raters):
+  reference 7   am_8M_transfer 8   am_3M_transfer 6   am_3M_scratch 3   am_8M_scratch 1
+So most scratch items were rated by B1 alone and most transfer items by five people. B1 scores consistency lower
+and naturalness higher than the other raters (means on stories 1-25: B1 4.04 / 2.48 / 4.28, R4 3.92 / 3.84 / 3.64,
+R5 3.52 / 2.92 / 3.12, R6 3.36 / 3.24 / 3.20, R3 2.92 / 2.80 / 2.52 for grammar / consistency / naturalness).
+In table A the scratch-vs-transfer difference is therefore mixed with who did the rating.
+
+A. All 50 items, every rating available (this is what stats.txt prints)
+  am_3M_scratch    n=10  grammar 3.40  consistency 1.61  naturalness 3.10
+  am_3M_transfer   n=10  grammar 3.42  consistency 2.32  naturalness 3.20
+  am_8M_scratch    n=10  grammar 3.64  consistency 1.76  naturalness 3.58
+  am_8M_transfer   n=10  grammar 3.42  consistency 2.66  naturalness 3.14
+  reference        n=10  grammar 4.70  consistency 4.64  naturalness 4.56
+
+B. Stories 1-25 only, five raters each (too few scratch items to compare scratch with transfer)
+  am_3M_scratch    n= 3  grammar 3.33  consistency 2.20  naturalness 2.67
+  am_3M_transfer   n= 6  grammar 3.03  consistency 2.53  naturalness 3.00
+  am_8M_scratch    n= 1  grammar 4.40  consistency 2.60  naturalness 3.80
+  am_8M_transfer   n= 8  grammar 3.02  consistency 2.58  naturalness 2.92
+  reference        n= 7  grammar 4.57  consistency 4.49  naturalness 4.37
+
+C. B1 alone, all 50 items (one rater, every system on all 10 openings: the fair scratch-vs-transfer comparison)
+  am_3M_scratch    n=10  grammar 3.60  consistency 1.30  naturalness 3.20
+  am_3M_transfer   n=10  grammar 3.80  consistency 1.70  naturalness 4.00
+  am_8M_scratch    n=10  grammar 3.70  consistency 1.60  naturalness 3.60
+  am_8M_transfer   n=10  grammar 3.80  consistency 2.00  naturalness 4.10
+  reference        n=10  grammar 4.90  consistency 4.90  naturalness 5.00
+
+D. Stories 1-25, without R3 (the rater who skimmed)
+  am_3M_scratch    n= 3  grammar 3.42  consistency 2.17  naturalness 2.67
+  am_3M_transfer   n= 6  grammar 3.17  consistency 2.54  naturalness 3.17
+  am_8M_scratch    n= 1  grammar 4.50  consistency 2.50  naturalness 4.00
+  am_8M_transfer   n= 8  grammar 3.16  consistency 2.56  naturalness 3.09
+  reference        n= 7  grammar 4.82  consistency 4.75  naturalness 4.75
+
+TRANSFER MINUS SCRATCH, paired by opening (10 openings; counts are openings where transfer is higher / equal / lower)
+                    all ratings (table A)        B1 alone (table C)
+  3M grammar        +0.02   4/3/3                +0.20   5/3/2
+  3M consistency    +0.71   6/1/3                +0.40   4/4/2
+  3M naturalness    +0.10   4/2/4                +0.80   7/2/1
+  8M grammar        -0.22   4/1/5                +0.10   3/4/3
+  8M consistency    +0.90   8/0/2                +0.40   5/2/3
+  8M naturalness    -0.44   2/3/5                +0.50   3/7/0
+
+HUMAN vs GEMINI JUDGE (Spearman, per item)            grammar  consistency  naturalness
+  all 50 items, reference included (stats.txt)          0.71      0.72         0.67
+  40 model items, reference left out                    0.53      0.43         0.41
+  stories 1-25, five raters, reference included (25)    0.78      0.83         0.76
+  stories 1-25, reference left out (18)                 0.43      0.59         0.39
+The reference continuations get top marks from both the judge and the raters, which lifts the correlation.
+Among the models' own continuations the agreement is moderate.
