@@ -19,7 +19,7 @@ the names of those checkpoints. With the Amharic vocabulary the models have 0.79
 | `stats.txt` | Confidence intervals, scratch-versus-transfer tests, human ratings | `analyze.py` |
 | `fig_size.png`, `fig_data.png`, `fig_drift.png`, `fig_judge.png` | Figures | `analyze.py` |
 | `human_ratings/` | The rated sheet, its key and one file per rater | see below |
-| `human_checks.txt` | Checks on the human-rating table in `stats.txt` | computed separately from `human_ratings/` |
+| `human_checks.txt` | Checks on the human-rating table in `stats.txt` | `human_checks.py` |
 
 ## Main numbers
 
@@ -46,20 +46,22 @@ continuations that introduce a character name that was not in the opening.
   the 3M and 8M models, from scratch and transfer). Raters did not know which system wrote
   which continuation. They scored grammar, consistency and naturalness from 1 to 5.
 - Five native Amharic speakers took part. Each was asked to rate the first 25 continuations.
-  B1 rated all 50, so continuations 26 to 50 have one rater (R4 also rated number 26).
-- One further rater code was excluded because it gave the top score to 47 consecutive
-  continuations in 2 to 6 seconds each.
-- R5 completed the last five continuations in a second session under another code. Those five
-  ratings were merged into R5's file.
+  B1 rated all 50, R5 the first 30 and R4 the first 26, so continuations 31 to 50 have one
+  rater.
+- Ratings under two further codes are not used. One gave the top score to 47 consecutive
+  continuations in 2 to 6 seconds each. The other covered only five continuations.
+- R5 rated continuations 21 to 30 in a second session under another code. Those ratings were
+  merged into R5's file.
 - `rating_key.csv` covers the 100 items of the full sheet. The 50 that were rated are in
   `rating_sheet_50.csv`.
 
 The per-system table in `stats.txt` averages every rating available for an item. Among the 25
 continuations with five raters, only 1 is from the 8M scratch model and 3 are from the 3M
-scratch model, so most scratch items were rated by B1 alone. B1 scores consistency lower and
-naturalness higher than the other raters. That table therefore mixes the difference between
-systems with the difference between raters. `human_checks.txt` gives the comparison for B1
-alone on all 50 items, where every system is rated on all 10 openings:
+scratch model. Of the 20 scratch items, 11 were rated by B1 alone, against 6 of the 20
+transfer items. B1 scores consistency lower and naturalness higher than the other raters.
+That table therefore mixes the difference between systems with the difference between
+raters. `human_checks.txt` gives the comparison for B1 alone on all 50 items, where every
+system is rated on all 10 openings:
 
 | System | Grammar | Consistency | Naturalness |
 |---|---|---|---|
