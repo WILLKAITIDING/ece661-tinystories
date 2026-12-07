@@ -64,8 +64,8 @@ Scores from 1 to 10 for the seed-0 models, English next to Amharic from scratch.
 - Grammar is higher in English at 3M and 8M.
 - The raw scores are not on the same footing in the two languages. The English reference
   continuations come from TinyStories and score 5.12 on creativity and 8.20 on naturalness.
-  The Amharic reference continuations were written by Gemini, which is also the judge, and
-  score 7.82 and 9.36.
+  The Amharic reference continuations were written by Gemini 3.8 Flash, a model of the same
+  family as the judge (Gemini 3.1 Pro), and score 7.82 and 9.36.
 
 ## Other measures
 

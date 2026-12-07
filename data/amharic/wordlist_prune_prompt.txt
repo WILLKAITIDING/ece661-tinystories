@@ -1,0 +1,12 @@
+You are helping build a vocabulary list for children's stories. For each English word below, which is supposed to be a {POS}, return a JSON object with a single key "words" whose value is a list of objects, one per input word, in the same order, with exactly these fields:
+
+- "word": the input word, unchanged
+- "is_pos": true only if a young child would commonly use this word as a {POS}; false if the {POS} sense is rare or adult (e.g., "seat" as a verb)
+- "aoa_years": integer, the age at which a typical English-speaking child learns this word in its {POS} sense
+- "culturally_foreign": true if the object, activity, or concept is uncommon in everyday life for a child in Ethiopia (e.g., reindeer, hockey, snowman); otherwise false
+- "note": short string, empty if nothing to say (e.g., "also a noun", "British spelling")
+
+Return only the JSON, no commentary. There are {N} input words, so the list must have exactly {N} objects.
+
+Words:
+{WORDS}
