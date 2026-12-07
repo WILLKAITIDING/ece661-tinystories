@@ -8,6 +8,15 @@
 
 The character names used in generation are in `scripts/amharic/names.csv`.
 
+## The human-written test set
+
+- The sources file lists 66 stories. The test set that was scored has 71 texts: four of the
+  stories are present in a second version with different wording, and one is present twice
+  with the same text. The five extra texts have no row in the sources file.
+- All 66 stories are translations into Amharic.
+- Three of the 66 are the example stories in `generation_prompt.txt`, so the model that wrote
+  the synthetic corpus saw them.
+
 ## Sources of the human-written stories
 
 - StoryWeaver (Pratham Books), https://storyweaver.org.in

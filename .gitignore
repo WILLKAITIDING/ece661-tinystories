@@ -40,6 +40,12 @@ checkpoints/
 hf_cache/
 wandb/
 
+# ---- Training runs (scripts/amharic) -----------------------------------------
+# Working folders of run_all.sh and run_english.sh: weights, logs and per-run
+# files. The summaries that are shared are under results/examples/.
+runs/
+runs_en/
+
 # ---- Datasets (large; regenerate or download instead) -----------------------
 data/raw/
 data/processed/

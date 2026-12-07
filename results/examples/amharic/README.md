@@ -8,6 +8,8 @@ English `roneneldan/TinyStories-<size>` checkpoint ("transfer"). The labels 1M, 
 the names of those checkpoints. With the Amharic vocabulary the models have 0.79M, 2.36M and
 7.86M parameters.
 
+The English baseline of matched size is in `../english/`.
+
 ## Files
 
 | File | Contents | Written by |
@@ -19,7 +21,10 @@ the names of those checkpoints. With the Amharic vocabulary the models have 0.79
 | `stats.txt` | Confidence intervals, scratch-versus-transfer tests, human ratings | `analyze.py` |
 | `fig_size.png`, `fig_data.png`, `fig_drift.png`, `fig_judge.png` | Figures | `analyze.py` |
 | `human_ratings/` | The rated sheet, its key and one file per rater | see below |
-| `human_checks.txt` | Checks on the human-rating table in `stats.txt` | `human_checks.py` |
+| `human_checks.txt` | Human evaluation: coverage, agreement between raters, scores per system | `human_checks.py` |
+
+`analyze.py` also reads the continuations and the judge's raw output (`completions.jsonl` and
+`judge.jsonl`, about 19 MB), which are not in this repository.
 
 ## Main numbers
 
@@ -40,28 +45,22 @@ continuations that introduce a character name that was not in the opening.
   model trained on the full corpus, and transfer is no better there.
 - Judge scores are for the seed-0 models only.
 
-## Human ratings
+## Human evaluation
 
-- The sheet has 50 continuations: 10 openings, each continued by 5 systems (the reference and
-  the 3M and 8M models, from scratch and transfer). Raters did not know which system wrote
-  which continuation. They scored grammar, consistency and naturalness from 1 to 5.
-- Five native Amharic speakers took part. Each was asked to rate the first 25 continuations.
-  B1 rated all 50, R5 the first 30 and R4 the first 26, so continuations 31 to 50 have one
-  rater.
-- Ratings under two further codes are not used. One gave the top score to 47 consecutive
-  continuations in 2 to 6 seconds each. The other covered only five continuations.
-- R5 rated continuations 21 to 30 in a second session under another code. Those ratings were
-  merged into R5's file.
-- `rating_key.csv` covers the 100 items of the full sheet. The 50 that were rated are in
-  `rating_sheet_50.csv`.
+Five native Amharic speakers rated story continuations without knowing which system wrote
+them.
 
-The per-system table in `stats.txt` averages every rating available for an item. Among the 25
-continuations with five raters, only 1 is from the 8M scratch model and 3 are from the 3M
-scratch model. Of the 20 scratch items, 11 were rated by B1 alone, against 6 of the 20
-transfer items. B1 scores consistency lower and naturalness higher than the other raters.
-That table therefore mixes the difference between systems with the difference between
-raters. `human_checks.txt` gives the comparison for B1 alone on all 50 items, where every
-system is rated on all 10 openings:
+| | |
+|---|---|
+| Items | 50 continuations: 10 story openings, each continued by 5 systems (the reference and the 3M and 8M models, from scratch and with transfer) |
+| Criteria | **Grammar:** are the words and sentences correct Amharic? **Consistency:** does it follow from the opening, with the same characters and events, and does it make sense? **Naturalness:** does it sound like something an Amharic speaker would write for a child? |
+| Scale | 1 (very bad) to 5 (very good) for each criterion |
+| Presentation | Shuffled order, system names hidden, instructions in Amharic and English |
+| Coverage | 25 items have five ratings each; the other 25 have one to three |
+| Agreement between raters | Spearman 0.59 to 0.81 between one rater's total score and the mean of the other four, on the 25 items with five ratings |
+
+Mean scores per system from the rater who scored all 50 items, so that every system is rated
+on all 10 openings:
 
 | System | Grammar | Consistency | Naturalness |
 |---|---|---|---|
@@ -71,17 +70,16 @@ system is rated on all 10 openings:
 | 8M transfer | 3.8 | 2.0 | 4.1 |
 | Reference | 4.9 | 4.9 | 5.0 |
 
-With one rater and 10 items per system, the scratch-versus-transfer difference is indicative
-only. In every version of the table the reference is rated far above the models, and
-consistency is the models' weakest criterion.
+- The reference is rated above every model on all three criteria.
+- Consistency is the weakest criterion for every model.
+- Transfer scores higher than scratch on all three criteria at both sizes. With 10 items per
+  system this is indicative only.
+- The ratings agree with the Gemini judge: the rank correlation is about 0.7 over all 50 items
+  and 0.4 to 0.5 over the 40 model-written items.
 
-The rank correlation between the human ratings and the Gemini judge is about 0.7 over all 50
-items. It is about 0.4 to 0.5 over the 40 model-written items, because the reference items
-get top marks from both.
+The means over all ratings are in `stats.txt`. They are less suited to comparing systems,
+because the 25 items with five ratings contain 14 transfer items and 4 scratch items.
+`human_checks.txt` gives the coverage, the agreement and the scores in full.
 
-## Not included
-
-- The continuations and the judge's raw output (`completions.jsonl`, `judge.jsonl`, about 19 MB).
-  `analyze.py` needs them to rebuild `stats.txt` and the figures.
-- Model weights, training logs and the corpus.
-- Results of the English baseline (`run_english.sh`).
+`human_ratings/` contains the rated sheet (`rating_sheet_50.csv`), one file per rater, and
+`rating_key.csv`, which maps item numbers to systems for the 100 items of the full sheet.

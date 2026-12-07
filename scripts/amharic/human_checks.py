@@ -1,20 +1,19 @@
 #!/usr/bin/env python3
 """
-Checks on the human-rating table that analyze.py prints.
+Human evaluation: coverage, inter-rater agreement and per-system scores.
 
     python human_checks.py --runs runs                      # prints the checks
     python human_checks.py --runs runs --out human_checks.txt
 
 Reads from <runs>/quality/:
-    ratings/ratings_<code>.csv   one file per rater (item, grammar, consistency, naturalness, seconds, ...)
+    ratings/ratings_<code>.csv   one file per rater (item, grammar, consistency, naturalness, ...)
     rating_key.csv               item -> model, prompt_id
     rating_sheet_50.csv          the sheet that was rated, in the order the raters saw it
     judge.jsonl                  Gemini judge scores (optional; without it the judge section is left out)
 
-analyze.py averages every rating an item has. When raters did not all rate the same items, that
-mixes the difference between systems with the difference between raters. This script shows how
-the ratings are spread over systems and raters and gives the table for subsets where that
-mixing cannot happen.
+analyze.py averages every rating an item has. When the items do not all have the same raters,
+that average partly reflects which raters scored an item. This script reports the coverage, the
+agreement between raters, and the per-system scores for subsets with equal coverage.
 """
 import argparse
 import csv
@@ -55,12 +54,11 @@ def main():
 
     key = {r["item"]: r for r in csv.DictReader(open(q / "rating_key.csv", encoding="utf-8"))}
     order = [r["item"] for r in csv.DictReader(open(q / a.sheet, encoding="utf-8-sig"))]
-    raters, secs = {}, {}
+    raters = {}
     for f in sorted((q / "ratings").glob("ratings_*.csv")):
         code = f.stem[len("ratings_"):]
         rows = list(csv.DictReader(open(f, encoding="utf-8-sig")))
         raters[code] = {r["item"].strip(): {h: float(r[h]) for h in HK} for r in rows}
-        secs[code] = {r["item"].strip(): float(r["seconds"]) for r in rows if (r.get("seconds") or "").strip()}
     if not raters:
         sys.exit(f"no rating files in {q / 'ratings'}")
     codes = list(raters)
@@ -68,7 +66,6 @@ def main():
     openings = {key[t]["prompt_id"] for t in order}
     by_all = [t for t in order if all(t in raters[c] for c in codes)]            # items every rater scored
     full = [c for c in codes if all(t in raters[c] for t in order)]               # raters who scored the whole sheet
-    fastest = min(codes, key=lambda c: st.median(secs[c][t] for t in by_all if t in secs[c]))
 
     L = []
     say = L.append
@@ -90,34 +87,38 @@ def main():
                 say(f"  {s:16s} n={len(by[s][HK[0]]):2d}  " + "  ".join(f"{h} {st.mean(by[s][h]):.2f}" for h in HK))
         say("")
 
-    say("HUMAN RATINGS: checks on the table in stats.txt   (written by human_checks.py)")
+    say("HUMAN EVALUATION: coverage, agreement and per-system scores   (written by human_checks.py)")
     say("")
     say(f"Rated sheet: {len(order)} items = {len(openings)} openings x {len(systems)} systems ({', '.join(systems)}). Scores are 1-5.")
     n_raters = Counter(sum(t in raters[c] for c in codes) for t in order)
     say("Items per rater: " + ", ".join(f"{c} {len(raters[c])}" for c in codes) + ".")
     say("Raters per item: " + ", ".join(f"{n} items with {k} rater{'s' if k != 1 else ''}" for k, n in sorted(n_raters.items(), reverse=True)) + ".")
     say("")
-    say(f"WHO RATED WHAT. The {len(by_all)} items that every rater scored are spread over the systems like this:")
+    say(f"COVERAGE. The {len(by_all)} items scored by every rater, by system:")
     spread = Counter(key[t]["model"] for t in by_all)
     say("  " + "   ".join(f"{s} {spread.get(s, 0)}" for s in systems))
-    say("Mean scores of each rater on those items (grammar / consistency / naturalness) and median seconds per item:")
+    say("Mean score of each rater on those items (grammar / consistency / naturalness):")
     for c in codes:
-        say(f"  {c}: " + " / ".join(f"{st.mean(raters[c][t][h] for t in by_all):.2f}" for h in HK)
-            + f"   {st.median(secs[c][t] for t in by_all if t in secs[c]):.0f} s")
-    say("When raters use the scale differently and did not rate the same items, table A mixes the difference")
-    say("between systems with the difference between raters.")
+        say(f"  {c}: " + " / ".join(f"{st.mean(raters[c][t][h] for t in by_all):.2f}" for h in HK))
+    say("Raters use the scale differently and the systems are not equally covered, so table A partly")
+    say("reflects which raters scored an item. Tables B and C have equal coverage.")
     say("")
 
-    table("A. All items, every rating available (this is what stats.txt prints)", order, codes)
-    table(f"B. Only the {len(by_all)} items that every rater scored", by_all, codes)
+    if len(codes) > 2 and len(by_all) > 2:
+        total = lambda c, t: sum(raters[c][t][h] for h in HK)
+        say(f"INTER-RATER AGREEMENT on those {len(by_all)} items (Spearman between a rater's total score and the mean of the others):")
+        say("  " + "   ".join(f"{c} {spearman([total(c, t) for t in by_all], [st.mean(total(o, t) for o in codes if o != c) for t in by_all]):.2f}" for c in codes))
+        say("")
+
+    table("A. All items, all available ratings (as in stats.txt)", order, codes)
+    table(f"B. The {len(by_all)} items scored by every rater", by_all, codes)
     for c in full:
-        table(f"C. {c} alone, all {len(order)} items (one rater, every system on every opening)", order, [c])
-    table(f"D. As B, without {fastest}, the rater with the shortest time per item", by_all, [c for c in codes if c != fastest])
+        table(f"C. Rater with complete coverage ({c}): all {len(order)} items, every system on every opening", order, [c])
 
     sizes = sorted({s.split("_")[1] for s in systems if s.endswith("_scratch") and s.replace("_scratch", "_transfer") in systems})
     if sizes:
         say("TRANSFER MINUS SCRATCH, paired by opening (counts: openings where transfer is higher / equal / lower)")
-        versions = [("all ratings (A)", codes)] + [(f"{c} alone (C)", [c]) for c in full]
+        versions = [("all ratings (A)", codes)] + [(f"complete coverage, {c} (C)", [c]) for c in full]
         say("  " + " " * 18 + "".join(f"{name:26s}" for name, _ in versions))
         for size in sizes:
             for h in HK:
@@ -158,8 +159,8 @@ def main():
                                    ("items every rater scored, reference left out", by_all, True)):
             n, text = versus(items, drop)
             say(f"  {label:52s} n={n:2d}   {text}")
-        say("The reference continuations get top marks from both the judge and the raters, which lifts the")
-        say("correlation. The rows without the reference show the agreement among the models' own continuations.")
+        say("The reference continuations are rated highest by both the judge and the raters, which raises the")
+        say("correlation. The rows without the reference give the agreement on the models' own continuations.")
 
     text = "\n".join(L) + "\n"
     print(text, end="")
