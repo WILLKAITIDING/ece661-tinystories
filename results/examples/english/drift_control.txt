@@ -1,0 +1,11 @@
+names: 97 (removed: End Baby Bear)   common names: Lily Timmy Tim Tom Jack Max
+openings: 50 in total, 21 with only uncommon names
+
+model                   as reported  corrected  common-name openings  uncommon-name openings
+en_1M_scratch                 55.2%      55.0%                 39.0%                   77.1%
+en_3M_scratch                 31.0%      30.6%                 25.9%                   37.1%
+en_3M_scratch_s1              28.2%      27.4%                 21.0%                   36.2%
+en_3M_scratch_s2              27.6%      27.0%                 19.7%                   37.1%
+en_8M_scratch                 14.8%      14.0%                 11.4%                   17.6%
+en_8M_scratch_s1              12.0%      11.8%                  7.6%                   17.6%
+en_8M_scratch_s2              13.2%      12.8%                 11.0%                   15.2%

@@ -1,0 +1,5 @@
+model,n,grammar,creativity,consistency,naturalness
+en_1M_scratch,250,2.57,2.71,1.24,1.37
+en_3M_scratch,250,4.14,3.57,1.91,2.19
+en_8M_scratch,250,5.84,3.92,2.6,3.16
+reference,50,9.88,5.12,9.42,8.2

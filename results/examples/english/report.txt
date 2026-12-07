@@ -1,0 +1,6 @@
+TinyStories stories read: 2,119,719   usable: 1,464,355   dropped: length 402,394, duplicate 251,009, odd_characters_or_empty 1,961
+sampled: train 48,452   valid 983   (seed 0)
+words: 7,482,567   mean words/story: 151   mean chars/story: 765
+stories with at least one listed name: 63.3%
+top names: Lily 8589, Timmy 3607, Tim 1938, Tom 1766, Jack 1606, Max 1468, Sam 1049, Lucy 1027, Ben 876, John 799, Sarah 743, Jane 642, Bob 636, Sue 625, End 553
+last names on the list (check these are really names): Rosie, Buddy, Annie, Leo, Jen, Maggie, Ted, Danny, Fin, Baby, Jerry, Bear, Grace, Mimi, Brownie

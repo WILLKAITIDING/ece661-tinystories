@@ -1,0 +1,8 @@
+run,init,size,train_stories,train_tokens,params_total,params_non_emb,valid_loss,valid_ppl,valid_bpb,natural_loss,natural_ppl,natural_bpb,best_step,last_step,minutes
+en_1M_scratch,scratch,1M,48452,9090003,785536,398464,2.7237,15.24,0.96,,,,7110,7110,10.7
+en_3M_scratch,scratch,3M,48452,9090003,2357504,1583360,2.1675,8.74,0.764,,,,7000,7110,11.1
+en_3M_scratch_s1,scratch,3M,48452,9090003,2357504,1583360,2.1706,8.76,0.7651,,,,7000,7110,11.2
+en_3M_scratch_s2,scratch,3M,48452,9090003,2357504,1583360,2.1655,8.72,0.7632,,,,7000,7110,11.0
+en_8M_scratch,scratch,8M,48452,9090003,7860736,6312448,1.8436,6.32,0.6498,,,,7110,7110,13.0
+en_8M_scratch_s1,scratch,8M,48452,9090003,7860736,6312448,1.8452,6.33,0.6503,,,,7110,7110,13.7
+en_8M_scratch_s2,scratch,8M,48452,9090003,7860736,6312448,1.8437,6.32,0.6498,,,,7000,7110,12.9
