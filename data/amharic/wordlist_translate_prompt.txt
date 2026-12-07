@@ -1,0 +1,14 @@
+For each English word below, which is a {POS}, give the Amharic equivalent that a 3-5-year-old Amharic-speaking child in Ethiopia would know and use. Use citation form: verbs as the infinitive (e.g. መሮጥ), nouns singular, adjectives in base form. Prefer the common everyday word over a formal or literary one.
+
+Return a JSON object with a single key "words" whose value is a list of objects, one per input word, in the same order, with exactly these fields:
+- "english": the input word, unchanged
+- "amharic": the Amharic word in Ge'ez (Fidel) script; empty string if there is no natural single-word equivalent
+- "transliteration": a simple Latin transliteration of the Amharic word
+- "child_appropriate": true if a 3-5-year-old would know and use the Amharic word; false otherwise
+- "culturally_foreign": true if the object, activity, or concept is uncommon in everyday Ethiopian life; false otherwise
+- "note": short string, empty if nothing to say (e.g. "loanword", "regional", "no single word; closest is ...", "same word as X")
+
+Return only the JSON, no commentary. There are {N} input words, so the list must have exactly {N} objects.
+
+Words:
+{WORDS}

@@ -1,0 +1,9 @@
+model,n,name_drift,real_words,finished,words
+reference,50,0.0,1.0,1.0,93.5
+en_1M_scratch,500,0.552,0.9962,1.0,88.5
+en_3M_scratch,500,0.31,0.9957,1.0,93.8
+en_3M_scratch_s1,500,0.282,0.9954,1.0,87.7
+en_3M_scratch_s2,500,0.276,0.9951,1.0,86.0
+en_8M_scratch,500,0.148,0.9981,1.0,93.7
+en_8M_scratch_s1,500,0.12,0.9979,1.0,88.7
+en_8M_scratch_s2,500,0.132,0.9974,1.0,89.6

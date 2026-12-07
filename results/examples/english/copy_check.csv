@@ -1,0 +1,9 @@
+model,n,seen_5gram,seen_8gram,longest_copy_mean,longest_copy_max,nearest_story_mean,over_half_from_one_story
+en_1M_scratch,500,0.1785,0.0083,8.5,17,0.0415,0
+en_3M_scratch,499,0.2296,0.0205,9.9,26,0.0504,0
+en_3M_scratch_s1,500,0.2314,0.0206,9.7,20,0.0539,0
+en_3M_scratch_s2,500,0.2226,0.0204,9.6,27,0.0523,0
+en_8M_scratch,500,0.2672,0.0305,10.6,22,0.0573,0
+en_8M_scratch_s1,500,0.2678,0.0332,10.7,33,0.06,1
+en_8M_scratch_s2,499,0.2614,0.0314,10.5,27,0.0571,0
+reference,50,0.2761,0.0445,11.3,23,0.0585,0

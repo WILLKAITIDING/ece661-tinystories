@@ -1,0 +1,59 @@
+PERPLEXITY on held-out synthetic stories (mean over seeds; n = number of seeds)
+  1M: scratch  33.82 (n=1)  transfer  29.27 (n=1)  change -13.5%
+  3M: scratch  15.61 (n=3)  transfer  13.94 (n=3)  change -10.7%
+  8M: scratch   9.71 (n=3)  transfer   9.31 (n=3)  change -4.1%
+
+DATA SCALING at 3M, equal training steps (validation perplexity)
+    6000 stories: scratch  21.26  transfer  20.56
+   12500 stories: scratch  17.03  transfer  15.73
+   25000 stories: scratch  15.88  transfer  14.40
+   48452 stories: scratch  15.61  transfer  13.94
+
+NAME DRIFT (share of continuations with a new character name), pooled over seeds, 95% interval over openings
+  also read quality_8M_seeds/: am_8M_scratch_s1, am_8M_scratch_s2, am_8M_transfer_s1, am_8M_transfer_s2
+  1M: scratch 97.8% (1 seeds)  transfer 97.6% (1 seeds)  difference -0.2% [-1.6%, +1.4%]  p=1.0000
+  3M: scratch 71.7% (3 seeds)  transfer 49.7% (3 seeds)  difference -22.0% [-25.8%, -18.2%]  p=0.0000
+  8M: scratch 30.2% (3 seeds)  transfer 15.1% (3 seeds)  difference -15.1% [-19.5%, -10.9%]  p=0.0000
+
+GEMINI JUDGE, mean score 1-10 with 95% interval over openings
+  am_1M_scratch      gramm 2.59 [2.43, 2.75]  creat 3.04 [2.92, 3.15]  consi 1.06 [1.03, 1.10]  natur 1.59 [1.49, 1.70]
+  am_1M_transfer     gramm 2.76 [2.60, 2.94]  creat 3.10 [2.97, 3.24]  consi 1.04 [1.00, 1.08]  natur 1.61 [1.50, 1.72]
+  am_3M_scratch      gramm 3.60 [3.44, 3.77]  creat 3.94 [3.79, 4.08]  consi 1.62 [1.48, 1.78]  natur 2.42 [2.30, 2.54]
+  am_3M_transfer     gramm 3.68 [3.50, 3.86]  creat 4.19 [4.08, 4.31]  consi 2.06 [1.90, 2.22]  natur 2.60 [2.47, 2.74]
+  am_8M_scratch      gramm 4.76 [4.49, 5.02]  creat 4.68 [4.54, 4.82]  consi 2.77 [2.52, 3.06]  natur 3.47 [3.26, 3.69]
+  am_8M_transfer     gramm 4.84 [4.61, 5.08]  creat 4.80 [4.65, 4.96]  consi 3.13 [2.92, 3.35]  natur 3.62 [3.41, 3.85]
+  reference          gramm 9.60 [9.42, 9.76]  creat 7.82 [7.54, 8.08]  consi 9.68 [9.46, 9.86]  natur 9.36 [9.14, 9.56]
+
+JUDGE: transfer minus scratch (paired by opening)
+  1M grammar      +0.17 [-0.04, +0.40]  p=0.1350
+  1M creativity   +0.06 [-0.09, +0.20]  p=0.4594
+  1M consistency  -0.03 [-0.07, +0.02]  p=0.2895
+  1M naturalness  +0.02 [-0.11, +0.15]  p=0.8605
+  3M grammar      +0.07 [-0.13, +0.27]  p=0.5148
+  3M creativity   +0.26 [+0.09, +0.42]  p=0.0052
+  3M consistency  +0.44 [+0.28, +0.59]  p=0.0000
+  3M naturalness  +0.19 [+0.04, +0.33]  p=0.0185
+  8M grammar      +0.09 [-0.17, +0.36]  p=0.5530
+  8M creativity   +0.12 [-0.10, +0.33]  p=0.3142
+  8M consistency  +0.36 [+0.10, +0.60]  p=0.0080
+  8M naturalness  +0.15 [-0.04, +0.34]  p=0.1555
+
+JUDGE vs NAME DRIFT: mean consistency 2.99 when no new name appears (n=589), 1.27 when one does (n=911)
+
+HUMAN RATINGS (1-5): 5 rater(s): ratings_B1 (50 items), ratings_R3 (25 items), ratings_R4 (26 items), ratings_R5 (30 items), ratings_R6 (25 items)
+  am_3M_scratch      n= 10  grammar 3.35  consistency 1.84  naturalness 2.99
+  am_3M_transfer     n= 10  grammar 3.38  consistency 2.32  naturalness 3.20
+  am_8M_scratch      n= 10  grammar 3.59  consistency 1.86  naturalness 3.48
+  am_8M_transfer     n= 10  grammar 3.38  consistency 2.66  naturalness 3.14
+  reference          n= 10  grammar 4.70  consistency 4.66  naturalness 4.58
+  agreement ratings_B1 vs ratings_R3 on 25 shared items (Spearman): grammar 0.35  consistency 0.70  naturalness 0.47
+  agreement ratings_B1 vs ratings_R4 on 26 shared items (Spearman): grammar 0.54  consistency 0.80  naturalness 0.69
+  agreement ratings_B1 vs ratings_R5 on 30 shared items (Spearman): grammar 0.51  consistency 0.64  naturalness 0.54
+  agreement ratings_B1 vs ratings_R6 on 25 shared items (Spearman): grammar 0.57  consistency 0.72  naturalness 0.57
+  agreement ratings_R3 vs ratings_R4 on 25 shared items (Spearman): grammar 0.68  consistency 0.39  naturalness 0.44
+  agreement ratings_R3 vs ratings_R5 on 25 shared items (Spearman): grammar 0.41  consistency 0.63  naturalness 0.27
+  agreement ratings_R3 vs ratings_R6 on 25 shared items (Spearman): grammar 0.53  consistency 0.56  naturalness 0.26
+  agreement ratings_R4 vs ratings_R5 on 26 shared items (Spearman): grammar 0.62  consistency 0.43  naturalness 0.68
+  agreement ratings_R4 vs ratings_R6 on 25 shared items (Spearman): grammar 0.64  consistency 0.51  naturalness 0.52
+  agreement ratings_R5 vs ratings_R6 on 25 shared items (Spearman): grammar 0.70  consistency 0.74  naturalness 0.61
+  human vs Gemini judge on 50 items (Spearman): grammar 0.71  consistency 0.71  naturalness 0.72
