@@ -164,6 +164,9 @@ python analyze.py --runs $RUNS                                # statistics and f
 `run_english.sh` builds the English baseline the same way. The human-written
 test set is optional; `extract_stories.py` rebuilds it from the source PDFs.
 
+Tables, figures and the human evaluation: `results/examples/amharic/`. English
+baseline: `results/examples/english/`.
+
 ## Using your own model
 
 You shouldn't need to rewrite any evaluation code. Implement one class with a
