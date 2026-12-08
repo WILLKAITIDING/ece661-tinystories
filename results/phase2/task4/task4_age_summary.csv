@@ -1,0 +1,21 @@
+model,split,A: 3 or under,B: 4-5,C: 6-7,D: 8-9,Unclassified
+deep_narrow_10m,train,25,57,16,0,2
+deep_narrow_10m,validation,23,56,15,0,6
+deep_narrow_5m,train,22,59,16,0,3
+deep_narrow_5m,validation,27,57,9,0,7
+gpt_neo_10m,train,16,56,24,0,4
+gpt_neo_10m,validation,23,60,15,0,2
+gpt_neo_5m,train,21,61,15,0,3
+gpt_neo_5m,validation,24,60,12,0,4
+mingru_10m,train,35,57,4,0,4
+mingru_10m,validation,40,53,3,0,4
+mingru_5m,train,40,47,9,0,4
+mingru_5m,validation,44,51,0,0,5
+modern_transformer_10m,train,11,55,27,0,7
+modern_transformer_10m,validation,20,53,24,1,2
+modern_transformer_5m,train,19,50,22,1,8
+modern_transformer_5m,validation,28,51,15,0,6
+shallow_wide_10m,train,18,63,16,0,3
+shallow_wide_10m,validation,20,60,13,1,6
+shallow_wide_5m,train,26,57,11,0,6
+shallow_wide_5m,validation,28,58,12,0,2

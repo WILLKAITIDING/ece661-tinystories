@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She loved to play in the sand, but her mommy said, \"Be careful not to let things go too close.\"\n\nOne day, Lily was playing in the sand when she saw a big, scary monster coming towards her. \"Help! Help!\" cried Lily. \"Don't worry, I'll help you,\" replied the monster. The monster jumped from the mud and got in his toy box.\n\nLily was so happy that she shouted, \"Thank you, monster! You are so cute, monster!\" The monster smiled and licked Lily's face. \"You're welcome, little girl!\" said the monster. \"I'm glad I could help you,\" replied Lily.\n\nThey continued to play with sand,",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Once upon a time, there was a little girl named Lily. She loved to play in the sand, but her mommy said, \"Be careful not to let things go too close.\"\n\nOne day, Lily was playing in the sand when she saw a big, scary monster coming towards her. \"Help! Help!\" cried Lily. \"Don't worry, I'll help you,\" replied the monster. The monster jumped from the mud and got in his toy box.\n\nLily was so happy that she shouted, \"Thank you, monster! You are so cute, monster!\" The monster smiled and licked Lily's face. \"You're welcome, little girl!\" said the monster. \"I'm glad I could help you,\" replied Lily.\n\nThey continued to play with sand,"
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He couldn't open it, so he asked his mommy to help him. \n\n\"Mommy, what are you looking for?\" asked the boy. \n\n\"I'm looking for an amazing place to play and hide in,\" Mommy said.\n\nThe boy was so excited! He followed the box out of the door and started to explore. He saw some flowers, and some old walls. He ran and played until he felt like he could hide in the mysterious cave. \n\nBut then, the boy realized something special was about to happen. There was a big dragon appear and saw the boy on his own. He smiled and the boy ran around the cave, happy to see the dragon and their surprise.",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "One day, a little boy found a mysterious box. He couldn't open it, so he asked his mommy to help him. \n\n\"Mommy, what are you looking for?\" asked the boy. \n\n\"I'm looking for an amazing place to play and hide in,\" Mommy said.\n\nThe boy was so excited! He followed the box out of the door and started to explore. He saw some flowers, and some old walls. He ran and played until he felt like he could hide in the mysterious cave. \n\nBut then, the boy realized something special was about to happen. There was a big dragon appear and saw the boy on his own. He smiled and the boy ran around the cave, happy to see the dragon and their surprise."
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " His mommy said, \"It is getting late, it is too cold for us.\" Tom was sad, but he still wanted to play in the rain. \n\nSo, he decided to use his imagination to help. When he got outside, he saw the wet rain. He thought it would make it nice, so he started to jump and splash. When it was all ready, Tom was happy.\n\nHe played in the rain for a while, but then it was time to go home. His mommy said, \"Ready or not go, Tom?\" Tom was sad and went inside to play.\n\nWhen he got back in, Tom had a big smile on his face. He had an even bigger dream to play",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Tom wanted to play outside, but it was raining. His mommy said, \"It is getting late, it is too cold for us.\" Tom was sad, but he still wanted to play in the rain. \n\nSo, he decided to use his imagination to help. When he got outside, he saw the wet rain. He thought it would make it nice, so he started to jump and splash. When it was all ready, Tom was happy.\n\nHe played in the rain for a while, but then it was time to go home. His mommy said, \"Ready or not go, Tom?\" Tom was sad and went inside to play.\n\nWhen he got back in, Tom had a big smile on his face. He had an even bigger dream to play"
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max had to go to school. He wanted to go to school, but there was no one wanted to wear him.\n\nMax saw a big box with a label on it. Max asked Max, \"What is in this box?\" Max replied, \"I don't know. It looks like someone who will come to their school.\" Max looked at the label and didn't know what to do.\n\nMax looked at Max and said, \"That's stupid! You should play with it.\" Max didn't like the label, but he decided to be silly too. They played with the box for a long time, pretending they were a king and a superhero.\n\nMax started to make silly faces. Max pretended to be funny.",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Lucy had a dog named Max. One morning, Max had to go to school. He wanted to go to school, but there was no one wanted to wear him.\n\nMax saw a big box with a label on it. Max asked Max, \"What is in this box?\" Max replied, \"I don't know. It looks like someone who will come to their school.\" Max looked at the label and didn't know what to do.\n\nMax looked at Max and said, \"That's stupid! You should play with it.\" Max didn't like the label, but he decided to be silly too. They played with the box for a long time, pretending they were a king and a superhero.\n\nMax started to make silly faces. Max pretended to be funny."
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had a big branch that stretched as far as it could. The bird was scared and didn't want to fly anymore.\n\nBut then, a wise old owl saw the bird and wanted to help. The wise owl flew up high and carefully lifted the bird with its beak. The bird felt happy and free again. The end.",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 70,
+        "finish_reason": "eos",
+        "full_text": "There was a little bird who was afraid to fly. The bird had a big branch that stretched as far as it could. The bird was scared and didn't want to fly anymore.\n\nBut then, a wise old owl saw the bird and wanted to help. The wise owl flew up high and carefully lifted the bird with its beak. The bird felt happy and free again. The end."
+    }
+]

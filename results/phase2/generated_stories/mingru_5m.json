@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She was playing in the park with her friends. Suddenly, her mom asked her to clean up her toys. Lily didn't want to, but her mom said she had to stay clean.\n\nLily felt sad and didn't understand why she couldn't play with her toys. She started to cry. Her mom heard her cry and ran to help. She tried to calm her down and said, \"Don't worry, we can fix your toys. We can fix it together.\" Lily felt better and took a deep breath. She made sure her toy was neat and organized in the right size.\n\nFrom that day on, Lily and her friends went on many more adventures together. They made many happy faces together and had lots of fun",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Once upon a time, there was a little girl named Lily. She was playing in the park with her friends. Suddenly, her mom asked her to clean up her toys. Lily didn't want to, but her mom said she had to stay clean.\n\nLily felt sad and didn't understand why she couldn't play with her toys. She started to cry. Her mom heard her cry and ran to help. She tried to calm her down and said, \"Don't worry, we can fix your toys. We can fix it together.\" Lily felt better and took a deep breath. She made sure her toy was neat and organized in the right size.\n\nFrom that day on, Lily and her friends went on many more adventures together. They made many happy faces together and had lots of fun"
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He was very curious and decided to open it. Inside the box, there was an empty box filled with colors. The box was empty, and the box was very quiet.\n\nThe little boy opened the box and found a lot of toys. He was very excited. He picked up all the toys and put them in the box. Then he went to his mommy and said, \"What's a toy?\"\n\nThe boy thought that was a wonderful idea. He played with the toys all day long, and it was even though the toy car was broken, and he couldn't wait to make it more fun and more games.\n\nThe end.",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 134,
+        "finish_reason": "eos",
+        "full_text": "One day, a little boy found a mysterious box. He was very curious and decided to open it. Inside the box, there was an empty box filled with colors. The box was empty, and the box was very quiet.\n\nThe little boy opened the box and found a lot of toys. He was very excited. He picked up all the toys and put them in the box. Then he went to his mommy and said, \"What's a toy?\"\n\nThe boy thought that was a wonderful idea. He played with the toys all day long, and it was even though the toy car was broken, and he couldn't wait to make it more fun and more games.\n\nThe end."
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " So, Lily started to get wet.\n\n\"Tom, come down, Lily! Don't you want to get a wet blanket now?\" Tom asked.\n\n\"Yes, let me sit on my soft couch and my blanket,\" Lily said.\n\nLily sat on the mattress and watched Tom, feeling sleepy. She had a cold and some medicine to dry off in the rain. But it was too hot.\n\n\"Tom, wake up! Don't take my blanket!\" Lily cried. \"I'm sorry, Tom!\"\n\nShe looked for her mom. But when she opened the door, she could not find her mom. There was an idea, but she also wanted to wear it.\n\n\"Lily",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Tom wanted to play outside, but it was raining. So, Lily started to get wet.\n\n\"Tom, come down, Lily! Don't you want to get a wet blanket now?\" Tom asked.\n\n\"Yes, let me sit on my soft couch and my blanket,\" Lily said.\n\nLily sat on the mattress and watched Tom, feeling sleepy. She had a cold and some medicine to dry off in the rain. But it was too hot.\n\n\"Tom, wake up! Don't take my blanket!\" Lily cried. \"I'm sorry, Tom!\"\n\nShe looked for her mom. But when she opened the door, she could not find her mom. There was an idea, but she also wanted to wear it.\n\n\"Lily"
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max's mom saw that her toys had shrunk in size. She was so happy to see Max. Max's mom told her not to worry, so Lily made a plan.\n\nLily remembered her mom's advice and decided to use her imagination. She was happy to help the new dog find its way home. Lily was grateful for Max's kindness and not worry anymore. She promised to come back and play together again soon.",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 87,
+        "finish_reason": "eos",
+        "full_text": "Lucy had a dog named Max. One morning, Max's mom saw that her toys had shrunk in size. She was so happy to see Max. Max's mom told her not to worry, so Lily made a plan.\n\nLily remembered her mom's advice and decided to use her imagination. She was happy to help the new dog find its way home. Lily was grateful for Max's kindness and not worry anymore. She promised to come back and play together again soon."
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had a bad life and wanted to keep it for itself.\n\nOne day, a little bird came to the rescue and rescued the bird. The bird fluttered and flew away. The bird was so happy to be with its friend. From that day on, the bird was always kind and gentle to everyone.",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 65,
+        "finish_reason": "eos",
+        "full_text": "There was a little bird who was afraid to fly. The bird had a bad life and wanted to keep it for itself.\n\nOne day, a little bird came to the rescue and rescued the bird. The bird fluttered and flew away. The bird was so happy to be with its friend. From that day on, the bird was always kind and gentle to everyone."
+    }
+]

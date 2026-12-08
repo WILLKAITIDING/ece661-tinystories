@@ -1,0 +1,20 @@
+run_name: gpt_neo_5m
+seed: 42
+output_dir: results/phase2/gpt_neo_5m
+
+model:
+  architecture: gpt_neo
+  hidden_size: 256
+  num_layers: 6
+  num_heads: 4
+
+data:
+  block_size: 256 # Number of tokens in each training sequence
+  max_train_stories: 10000 # Limits how many stories we train on
+  max_val_stories: 1000 # Limits how many stories we validate on
+
+training:
+  batch_size: 8 # Number of sequences processed per weight update
+  epochs: 1
+  learning_rate: 0.0003
+  weight_decay: 0.01

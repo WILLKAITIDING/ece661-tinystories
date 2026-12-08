@@ -1,0 +1,57 @@
+[
+    {
+        "prompt": "Once upon a time, there was a little girl named Lily.",
+        "completion": " She loved to play in the sand and make sandcastles. One day, she met a prince who was very wealthy.\n\nLily and the prince became friends and played together every day. One day, Lily and the prince found a secret treasure treasure box that was buried. It was so shiny and heavy.\n\nLily: \"Hello? Who's there?\"\n\nThe prince looked up and replied, \"I'm from far away. Can I come with you?\"\n\nLily: \"No, you're too little. I'm not like you.\"\n\nThe prince was so happy to hear that. He said goodbye to Lily and went on his way. When he came home, he revealed his treasure box!",
+        "prompt_index": 0,
+        "sample_index": 0,
+        "seed": 42,
+        "n_prompt_tokens": 13,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Once upon a time, there was a little girl named Lily. She loved to play in the sand and make sandcastles. One day, she met a prince who was very wealthy.\n\nLily and the prince became friends and played together every day. One day, Lily and the prince found a secret treasure treasure box that was buried. It was so shiny and heavy.\n\nLily: \"Hello? Who's there?\"\n\nThe prince looked up and replied, \"I'm from far away. Can I come with you?\"\n\nLily: \"No, you're too little. I'm not like you.\"\n\nThe prince was so happy to hear that. He said goodbye to Lily and went on his way. When he came home, he revealed his treasure box!"
+    },
+    {
+        "prompt": "One day, a little boy found a mysterious box.",
+        "completion": " He was curious and asked his mom if he could open it. His mom opened it and opened it. Inside the box was a toy bear that shone in the sun. The boy was so happy and put the bear in his pocket. He couldn't wait to show his mom.\n\nThe little boy and his mom kept the teddy bear safe in their house. They put the bear and made it together. The little boy said goodbye to the teddy bear and never forgot to share his new things!",
+        "prompt_index": 1,
+        "sample_index": 0,
+        "seed": 43,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 102,
+        "finish_reason": "eos",
+        "full_text": "One day, a little boy found a mysterious box. He was curious and asked his mom if he could open it. His mom opened it and opened it. Inside the box was a toy bear that shone in the sun. The boy was so happy and put the bear in his pocket. He couldn't wait to show his mom.\n\nThe little boy and his mom kept the teddy bear safe in their house. They put the bear and made it together. The little boy said goodbye to the teddy bear and never forgot to share his new things!"
+    },
+    {
+        "prompt": "Tom wanted to play outside, but it was raining.",
+        "completion": " Mom said it was okay, so it wouldn't rain anymore. The raindrops made rain from cold and rain. Tom was happy and said, \"Yay! I like rain!\"",
+        "prompt_index": 2,
+        "sample_index": 0,
+        "seed": 44,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 37,
+        "finish_reason": "eos",
+        "full_text": "Tom wanted to play outside, but it was raining. Mom said it was okay, so it wouldn't rain anymore. The raindrops made rain from cold and rain. Tom was happy and said, \"Yay! I like rain!\""
+    },
+    {
+        "prompt": "Lucy had a dog named Max. One morning,",
+        "completion": " Max asked his friend, Sue, \"What is that big truck?\"\n\nSue answered, \"It's a big, white truck. It drives up in the wind and blows air. Sometimes, a truck is heavy and has a lot of weight. Don't worry, the truck will turn it up!\"\n\nMax and Sue looked at the driver and saw that the truck was heavy. They decided to drive it out of the way. They drove to a new place where their trucks were going. At the new place, Max and Sue saw that they had to get fuel for their truck. They had been working hard to make it.\n\nIn the end, Max and Sue got to move again. They were very happy and proud",
+        "prompt_index": 3,
+        "sample_index": 0,
+        "seed": 45,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 150,
+        "finish_reason": "length",
+        "full_text": "Lucy had a dog named Max. One morning, Max asked his friend, Sue, \"What is that big truck?\"\n\nSue answered, \"It's a big, white truck. It drives up in the wind and blows air. Sometimes, a truck is heavy and has a lot of weight. Don't worry, the truck will turn it up!\"\n\nMax and Sue looked at the driver and saw that the truck was heavy. They decided to drive it out of the way. They drove to a new place where their trucks were going. At the new place, Max and Sue saw that they had to get fuel for their truck. They had been working hard to make it.\n\nIn the end, Max and Sue got to move again. They were very happy and proud"
+    },
+    {
+        "prompt": "There was a little bird who was afraid to fly.",
+        "completion": " The bird had a big branch that scared the little bird. The branch was very old and it fell down, making a loud noise. \n\nThe little bird was very scared and didn't know what to do. It had hurt its leg. It had wanted to fly away. But then it saw some other birds and started to flap its wings to fly away. \n\nThe bird looked up at the other birds and felt scared. It had a plan to fly away and escape from them. So it flew away. The bird followed the little bird until it came back to a big tree. Now it was safe and sound again. The bird was happy again and flew away to find a safe place to rest.",
+        "prompt_index": 4,
+        "sample_index": 0,
+        "seed": 46,
+        "n_prompt_tokens": 11,
+        "n_new_tokens": 145,
+        "finish_reason": "eos",
+        "full_text": "There was a little bird who was afraid to fly. The bird had a big branch that scared the little bird. The branch was very old and it fell down, making a loud noise. \n\nThe little bird was very scared and didn't know what to do. It had hurt its leg. It had wanted to fly away. But then it saw some other birds and started to flap its wings to fly away. \n\nThe bird looked up at the other birds and felt scared. It had a plan to fly away and escape from them. So it flew away. The bird followed the little bird until it came back to a big tree. Now it was safe and sound again. The bird was happy again and flew away to find a safe place to rest."
+    }
+]
