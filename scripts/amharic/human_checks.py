@@ -13,7 +13,8 @@ Reads from <runs>/quality/:
 
 analyze.py averages every rating an item has. When the items do not all have the same raters,
 that average partly reflects which raters scored an item. This script reports the coverage, the
-agreement between raters, and the per-system scores for subsets with equal coverage.
+agreement between raters, and the per-system scores. When every rater scored the same items there
+is one table; otherwise it also gives the tables for the subsets with equal coverage.
 """
 import argparse
 import csv
@@ -64,7 +65,9 @@ def main():
     codes = list(raters)
     systems = sorted({key[t]["model"] for t in order})
     openings = {key[t]["prompt_id"] for t in order}
+    rated = [t for t in order if any(t in raters[c] for c in codes)]            # items with at least one rating
     by_all = [t for t in order if all(t in raters[c] for c in codes)]            # items every rater scored
+    equal = len(by_all) == len(rated)                                             # every rater scored the same items
     full = [c for c in codes if all(t in raters[c] for t in order)]               # raters who scored the whole sheet
 
     L = []
@@ -85,6 +88,12 @@ def main():
         for s in systems:
             if s in by:
                 say(f"  {s:16s} n={len(by[s][HK[0]]):2d}  " + "  ".join(f"{h} {st.mean(by[s][h]):.2f}" for h in HK))
+        models = [s for s in systems if s != "reference" and s in by]
+        for name, group in (("all scratch", [s for s in models if s.endswith("_scratch")]),
+                            ("all transfer", [s for s in models if s.endswith("_transfer")]), ("all models", models)):
+            if len(group) > 1:
+                say(f"  {name:16s} n={sum(len(by[s][HK[0]]) for s in group):2d}  "
+                    + "  ".join(f"{h} {st.mean(v for s in group for v in by[s][h]):.2f}" for h in HK))
         say("")
 
     say("HUMAN EVALUATION: coverage, agreement and per-system scores   (written by human_checks.py)")
@@ -92,7 +101,10 @@ def main():
     say(f"Rated sheet: {len(order)} items = {len(openings)} openings x {len(systems)} systems ({', '.join(systems)}). Scores are 1-5.")
     n_raters = Counter(sum(t in raters[c] for c in codes) for t in order)
     say("Items per rater: " + ", ".join(f"{c} {len(raters[c])}" for c in codes) + ".")
-    say("Raters per item: " + ", ".join(f"{n} items with {k} rater{'s' if k != 1 else ''}" for k, n in sorted(n_raters.items(), reverse=True)) + ".")
+    if equal:
+        say(f"Every rater scored the same {len(by_all)} items.")
+    else:
+        say("Raters per item: " + ", ".join(f"{n} items with {k} rater{'s' if k != 1 else ''}" for k, n in sorted(n_raters.items(), reverse=True)) + ".")
     say("")
     say(f"COVERAGE. The {len(by_all)} items scored by every rater, by system:")
     spread = Counter(key[t]["model"] for t in by_all)
@@ -100,25 +112,46 @@ def main():
     say("Mean score of each rater on those items (grammar / consistency / naturalness):")
     for c in codes:
         say(f"  {c}: " + " / ".join(f"{st.mean(raters[c][t][h] for t in by_all):.2f}" for h in HK))
-    say("Raters use the scale differently and the systems are not equally covered, so table A partly")
-    say("reflects which raters scored an item. Tables B and C have equal coverage.")
+    if equal:
+        say("Raters use the scale differently. Every item has the same raters, so the scores per system")
+        say("below do not depend on which raters scored an item. The systems have unequal numbers of items.")
+    else:
+        say("Raters use the scale differently and the systems are not equally covered, so table A partly")
+        say("reflects which raters scored an item. Tables B and C have equal coverage.")
     say("")
 
     if len(codes) > 2 and len(by_all) > 2:
         total = lambda c, t: sum(raters[c][t][h] for h in HK)
         say(f"INTER-RATER AGREEMENT on those {len(by_all)} items (Spearman between a rater's total score and the mean of the others):")
-        say("  " + "   ".join(f"{c} {spearman([total(c, t) for t in by_all], [st.mean(total(o, t) for o in codes if o != c) for t in by_all]):.2f}" for c in codes))
+        agree = lambda items: "   ".join(
+            f"{c} {spearman([total(c, t) for t in items], [st.mean(total(o, t) for o in codes if o != c) for t in items]):.2f}" for c in codes)
+        say("  " + agree(by_all))
+        own = [t for t in by_all if key[t]["model"] != "reference"]
+        if 2 < len(own) < len(by_all):
+            say(f"  on the {len(own)} model-written items only (reference left out):")
+            say("  " + agree(own))
         say("")
 
-    table("A. All items, all available ratings (as in stats.txt)", order, codes)
-    table(f"B. The {len(by_all)} items scored by every rater", by_all, codes)
-    for c in full:
-        table(f"C. Rater with complete coverage ({c}): all {len(order)} items, every system on every opening", order, [c])
+    if equal:
+        table(f"SCORES PER SYSTEM: the {len(by_all)} items, mean over the {len(codes)} raters (as in stats.txt)", by_all, codes)
+        own = [t for t in by_all if key[t]["model"] != "reference"]
+        ref = [t for t in by_all if key[t]["model"] == "reference"]
+        if own and ref:
+            say(f"EACH RATER: the {len(own)} model-written items against the {len(ref)} reference items (grammar / consistency / naturalness)")
+            for c in codes:
+                side = lambda items: " / ".join(f"{st.mean(raters[c][t][h] for t in items):.2f}" for h in HK)
+                say(f"  {c}: models {side(own)}   reference {side(ref)}")
+            say("")
+    else:
+        table("A. All items, all available ratings (as in stats.txt)", order, codes)
+        table(f"B. The {len(by_all)} items scored by every rater", by_all, codes)
+        for c in full:
+            table(f"C. Rater with complete coverage ({c}): all {len(order)} items, every system on every opening", order, [c])
 
     sizes = sorted({s.split("_")[1] for s in systems if s.endswith("_scratch") and s.replace("_scratch", "_transfer") in systems})
     if sizes:
         say("TRANSFER MINUS SCRATCH, paired by opening (counts: openings where transfer is higher / equal / lower)")
-        versions = [("all ratings (A)", codes)] + [(f"complete coverage, {c} (C)", [c]) for c in full]
+        versions = [("all raters" if equal else "all ratings (A)", codes)] + [(f"complete coverage, {c} (C)", [c]) for c in full]
         say("  " + " " * 18 + "".join(f"{name:26s}" for name, _ in versions))
         for size in sizes:
             for h in HK:
@@ -134,6 +167,9 @@ def main():
                     cell = f"{st.mean(d):+.2f}  {sum(x > 0 for x in d)}/{sum(x == 0 for x in d)}/{sum(x < 0 for x in d)} of {len(d)}" if d else "-"
                     line += f"{cell:26s}"
                 say(line)
+        if equal:
+            say("  Only the openings that have both versions among the rated items are counted; with so few")
+            say("  pairs the ratings do not compare scratch with transfer.")
         say("")
 
     jpath = q / "judge.jsonl"
@@ -153,10 +189,12 @@ def main():
             return len(xs[HK[0]]), "   ".join(f"{h} {spearman(xs[h], ys[h]):.2f}" for h in HK)
 
         say("HUMAN vs GEMINI JUDGE (Spearman, per item)")
-        for label, items, drop in ((f"all {len(order)} items, reference included (stats.txt)", order, False),
-                                   ("all items, reference left out", order, True),
-                                   ("items every rater scored, reference included", by_all, False),
-                                   ("items every rater scored, reference left out", by_all, True)):
+        rows = [(f"all {len(rated)} rated items, reference included (stats.txt)", rated, False),
+                ("all rated items, reference left out", rated, True)]
+        if not equal:
+            rows += [("items every rater scored, reference included", by_all, False),
+                     ("items every rater scored, reference left out", by_all, True)]
+        for label, items, drop in rows:
             n, text = versus(items, drop)
             say(f"  {label:52s} n={n:2d}   {text}")
         say("The reference continuations are rated highest by both the judge and the raters, which raises the")

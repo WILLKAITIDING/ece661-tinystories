@@ -40,20 +40,16 @@ JUDGE: transfer minus scratch (paired by opening)
 
 JUDGE vs NAME DRIFT: mean consistency 2.99 when no new name appears (n=589), 1.27 when one does (n=911)
 
-HUMAN RATINGS (1-5): 5 rater(s): ratings_B1 (50 items), ratings_R3 (25 items), ratings_R4 (26 items), ratings_R5 (30 items), ratings_R6 (25 items)
-  am_3M_scratch      n= 10  grammar 3.35  consistency 1.84  naturalness 2.99
-  am_3M_transfer     n= 10  grammar 3.38  consistency 2.32  naturalness 3.20
-  am_8M_scratch      n= 10  grammar 3.59  consistency 1.86  naturalness 3.48
-  am_8M_transfer     n= 10  grammar 3.38  consistency 2.66  naturalness 3.14
-  reference          n= 10  grammar 4.70  consistency 4.66  naturalness 4.58
-  agreement ratings_B1 vs ratings_R3 on 25 shared items (Spearman): grammar 0.35  consistency 0.70  naturalness 0.47
-  agreement ratings_B1 vs ratings_R4 on 26 shared items (Spearman): grammar 0.54  consistency 0.80  naturalness 0.69
-  agreement ratings_B1 vs ratings_R5 on 30 shared items (Spearman): grammar 0.51  consistency 0.64  naturalness 0.54
+HUMAN RATINGS (1-5): 4 rater(s): ratings_B1 (25 items), ratings_R4 (25 items), ratings_R5 (25 items), ratings_R6 (25 items)
+  am_3M_scratch      n=  3  grammar 3.08  consistency 2.08  naturalness 2.42
+  am_3M_transfer     n=  6  grammar 3.08  consistency 2.54  naturalness 3.17
+  am_8M_scratch      n=  1  grammar 4.50  consistency 2.50  naturalness 4.00
+  am_8M_transfer     n=  8  grammar 3.09  consistency 2.56  naturalness 3.09
+  reference          n=  7  grammar 4.82  consistency 4.79  naturalness 4.79
+  agreement ratings_B1 vs ratings_R4 on 25 shared items (Spearman): grammar 0.53  consistency 0.80  naturalness 0.69
+  agreement ratings_B1 vs ratings_R5 on 25 shared items (Spearman): grammar 0.56  consistency 0.72  naturalness 0.64
   agreement ratings_B1 vs ratings_R6 on 25 shared items (Spearman): grammar 0.57  consistency 0.72  naturalness 0.57
-  agreement ratings_R3 vs ratings_R4 on 25 shared items (Spearman): grammar 0.68  consistency 0.39  naturalness 0.44
-  agreement ratings_R3 vs ratings_R5 on 25 shared items (Spearman): grammar 0.41  consistency 0.63  naturalness 0.27
-  agreement ratings_R3 vs ratings_R6 on 25 shared items (Spearman): grammar 0.53  consistency 0.56  naturalness 0.26
-  agreement ratings_R4 vs ratings_R5 on 26 shared items (Spearman): grammar 0.62  consistency 0.43  naturalness 0.68
+  agreement ratings_R4 vs ratings_R5 on 25 shared items (Spearman): grammar 0.67  consistency 0.49  naturalness 0.70
   agreement ratings_R4 vs ratings_R6 on 25 shared items (Spearman): grammar 0.64  consistency 0.51  naturalness 0.52
   agreement ratings_R5 vs ratings_R6 on 25 shared items (Spearman): grammar 0.70  consistency 0.74  naturalness 0.61
-  human vs Gemini judge on 50 items (Spearman): grammar 0.71  consistency 0.71  naturalness 0.72
+  human vs Gemini judge on 25 items (Spearman): grammar 0.62  consistency 0.81  naturalness 0.79

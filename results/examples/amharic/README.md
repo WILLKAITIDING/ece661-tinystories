@@ -47,39 +47,37 @@ continuations that introduce a character name that was not in the opening.
 
 ## Human evaluation
 
-Five native Amharic speakers rated story continuations without knowing which system wrote
+Four native Amharic speakers rated story continuations without knowing which system wrote
 them.
 
 | | |
 |---|---|
-| Items | 50 continuations: 10 story openings, each continued by 5 systems (the reference and the 3M and 8M models, from scratch and with transfer) |
+| Items | 25 continuations of 10 story openings, the same 25 for every rater: 18 written by the 3M and 8M models and 7 by Gemini (the reference). The rated sheet has 50 items; each rater was asked for the first 25, and only those are analysed |
+| Raters | Six people took part. Two are left out because they gave their scores too quickly to have read the text: their median time per item was 3 and 18 seconds, for about 110 words. The four raters used took a median of 32 to 80 seconds |
 | Criteria | **Grammar:** are the words and sentences correct Amharic? **Consistency:** does it follow from the opening, with the same characters and events, and does it make sense? **Naturalness:** does it sound like something an Amharic speaker would write for a child? |
 | Scale | 1 (very bad) to 5 (very good) for each criterion |
 | Presentation | Shuffled order, system names hidden, instructions in Amharic and English |
-| Coverage | 25 items have five ratings each; the other 25 have one to three |
-| Agreement between raters | Spearman 0.59 to 0.81 between one rater's total score and the mean of the other four, on the 25 items with five ratings |
+| Agreement between raters | Spearman 0.68 to 0.79 between one rater's total score and the mean of the other three over the 25 items; 0.20 to 0.49 over the 18 model-written items |
 
-Mean scores per system from the rater who scored all 50 items, so that every system is rated
-on all 10 openings:
+Mean scores over the four raters:
 
-| System | Grammar | Consistency | Naturalness |
-|---|---|---|---|
-| 3M scratch | 3.6 | 1.3 | 3.2 |
-| 3M transfer | 3.8 | 1.7 | 4.0 |
-| 8M scratch | 3.7 | 1.6 | 3.6 |
-| 8M transfer | 3.8 | 2.0 | 4.1 |
-| Reference | 4.9 | 4.9 | 5.0 |
+| Written by | Items | Grammar | Consistency | Naturalness |
+|---|---|---|---|---|
+| Models (3M and 8M) | 18 | 3.2 | 2.5 | 3.1 |
+| Gemini (reference) | 7 | 4.8 | 4.8 | 4.8 |
 
-- The reference is rated above every model on all three criteria.
-- Consistency is the weakest criterion for every model.
-- Transfer scores higher than scratch on all three criteria at both sizes. With 10 items per
-  system this is indicative only.
-- The ratings agree with the Gemini judge: the rank correlation is about 0.7 over all 50 items
-  and 0.4 to 0.5 over the 40 model-written items.
+- Every rater scores the reference above the model-written continuations, by 1.5 to 2.6
+  points on average.
+- Consistency is the lowest of the three criteria for the models. Most of the gap comes from
+  one rater; the other three score the three criteria within 0.4 of each other.
+- The ratings do not compare scratch with transfer: the 25 items contain 4 continuations from
+  scratch models and 14 from transfer models.
+- Agreement with the Gemini judge: the rank correlation is 0.6 to 0.8 over the 25 items. Over
+  the 18 model-written items it is about 0.5 for consistency and naturalness and zero for
+  grammar.
 
-The means over all ratings are in `stats.txt`. They are less suited to comparing systems,
-because the 25 items with five ratings contain 14 transfer items and 4 scratch items.
-`human_checks.txt` gives the coverage, the agreement and the scores in full.
+`stats.txt` and `human_checks.txt` give the scores per system and per rater in full.
 
-`human_ratings/` contains the rated sheet (`rating_sheet_50.csv`), one file per rater, and
+`human_ratings/` contains the rated sheet (`rating_sheet_50.csv`), one file per rater with the
+25 analysed items, and
 `rating_key.csv`, which maps item numbers to systems for the 100 items of the full sheet.

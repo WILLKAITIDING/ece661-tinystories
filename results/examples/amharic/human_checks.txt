@@ -1,57 +1,53 @@
 HUMAN EVALUATION: coverage, agreement and per-system scores   (written by human_checks.py)
 
 Rated sheet: 50 items = 10 openings x 5 systems (am_3M_scratch, am_3M_transfer, am_8M_scratch, am_8M_transfer, reference). Scores are 1-5.
-Items per rater: B1 50, R3 25, R4 26, R5 30, R6 25.
-Raters per item: 25 items with 5 raters, 1 items with 3 raters, 4 items with 2 raters, 20 items with 1 rater.
+Items per rater: B1 25, R4 25, R5 25, R6 25.
+Every rater scored the same 25 items.
 
 COVERAGE. The 25 items scored by every rater, by system:
   am_3M_scratch 3   am_3M_transfer 6   am_8M_scratch 1   am_8M_transfer 8   reference 7
 Mean score of each rater on those items (grammar / consistency / naturalness):
   B1: 4.04 / 2.48 / 4.28
-  R3: 2.92 / 2.80 / 2.52
   R4: 3.92 / 3.84 / 3.64
   R5: 3.20 / 2.92 / 3.04
   R6: 3.36 / 3.24 / 3.20
-Raters use the scale differently and the systems are not equally covered, so table A partly
-reflects which raters scored an item. Tables B and C have equal coverage.
+Raters use the scale differently. Every item has the same raters, so the scores per system
+below do not depend on which raters scored an item. The systems have unequal numbers of items.
 
 INTER-RATER AGREEMENT on those 25 items (Spearman between a rater's total score and the mean of the others):
-  B1 0.81   R3 0.59   R4 0.72   R5 0.72   R6 0.69
+  B1 0.79   R4 0.68   R5 0.74   R6 0.68
+  on the 18 model-written items only (reference left out):
+  B1 0.49   R4 0.20   R5 0.33   R6 0.32
 
-A. All items, all available ratings (as in stats.txt)
-  am_3M_scratch    n=10  grammar 3.35  consistency 1.84  naturalness 2.99
-  am_3M_transfer   n=10  grammar 3.38  consistency 2.32  naturalness 3.20
-  am_8M_scratch    n=10  grammar 3.59  consistency 1.86  naturalness 3.48
-  am_8M_transfer   n=10  grammar 3.38  consistency 2.66  naturalness 3.14
-  reference        n=10  grammar 4.70  consistency 4.66  naturalness 4.58
+SCORES PER SYSTEM: the 25 items, mean over the 4 raters (as in stats.txt)
+  am_3M_scratch    n= 3  grammar 3.08  consistency 2.08  naturalness 2.42
+  am_3M_transfer   n= 6  grammar 3.08  consistency 2.54  naturalness 3.17
+  am_8M_scratch    n= 1  grammar 4.50  consistency 2.50  naturalness 4.00
+  am_8M_transfer   n= 8  grammar 3.09  consistency 2.56  naturalness 3.09
+  reference        n= 7  grammar 4.82  consistency 4.79  naturalness 4.79
+  all scratch      n= 4  grammar 3.44  consistency 2.19  naturalness 2.81
+  all transfer     n=14  grammar 3.09  consistency 2.55  naturalness 3.12
+  all models       n=18  grammar 3.17  consistency 2.47  naturalness 3.06
 
-B. The 25 items scored by every rater
-  am_3M_scratch    n= 3  grammar 3.07  consistency 2.13  naturalness 2.47
-  am_3M_transfer   n= 6  grammar 2.97  consistency 2.53  naturalness 3.00
-  am_8M_scratch    n= 1  grammar 4.40  consistency 2.60  naturalness 3.80
-  am_8M_transfer   n= 8  grammar 2.98  consistency 2.58  naturalness 2.92
-  reference        n= 7  grammar 4.57  consistency 4.51  naturalness 4.40
-
-C. Rater with complete coverage (B1): all 50 items, every system on every opening
-  am_3M_scratch    n=10  grammar 3.60  consistency 1.30  naturalness 3.20
-  am_3M_transfer   n=10  grammar 3.80  consistency 1.70  naturalness 4.00
-  am_8M_scratch    n=10  grammar 3.70  consistency 1.60  naturalness 3.60
-  am_8M_transfer   n=10  grammar 3.80  consistency 2.00  naturalness 4.10
-  reference        n=10  grammar 4.90  consistency 4.90  naturalness 5.00
+EACH RATER: the 18 model-written items against the 7 reference items (grammar / consistency / naturalness)
+  B1: models 3.72 / 1.56 / 4.00   reference 4.86 / 4.86 / 5.00
+  R4: models 3.56 / 3.39 / 3.17   reference 4.86 / 5.00 / 4.86
+  R5: models 2.50 / 2.22 / 2.28   reference 5.00 / 4.71 / 5.00
+  R6: models 2.89 / 2.72 / 2.78   reference 4.57 / 4.57 / 4.29
 
 TRANSFER MINUS SCRATCH, paired by opening (counts: openings where transfer is higher / equal / lower)
-                    all ratings (A)           complete coverage, B1 (C) 
-  3M grammar        +0.03  4/2/4 of 10        +0.20  5/3/2 of 10        
-  3M consistency    +0.48  5/0/5 of 10        +0.40  4/4/2 of 10        
-  3M naturalness    +0.21  4/3/3 of 10        +0.80  7/2/1 of 10        
-  8M grammar        -0.21  4/0/6 of 10        +0.10  3/4/3 of 10        
-  8M consistency    +0.80  7/0/3 of 10        +0.40  5/2/3 of 10        
-  8M naturalness    -0.34  3/2/5 of 10        +0.50  3/7/0 of 10        
+                    all raters                
+  3M grammar        -0.17  1/0/2 of 3         
+  3M consistency    +0.67  3/0/0 of 3         
+  3M naturalness    +0.92  2/1/0 of 3         
+  8M grammar        -1.25  0/0/1 of 1         
+  8M consistency    -0.75  0/0/1 of 1         
+  8M naturalness    -1.25  0/0/1 of 1         
+  Only the openings that have both versions among the rated items are counted; with so few
+  pairs the ratings do not compare scratch with transfer.
 
 HUMAN vs GEMINI JUDGE (Spearman, per item)
-  all 50 items, reference included (stats.txt)         n=50   grammar 0.71   consistency 0.71   naturalness 0.72
-  all items, reference left out                        n=40   grammar 0.52   consistency 0.42   naturalness 0.47
-  items every rater scored, reference included         n=25   grammar 0.70   consistency 0.84   naturalness 0.78
-  items every rater scored, reference left out         n=18   grammar 0.22   consistency 0.60   naturalness 0.44
+  all 25 rated items, reference included (stats.txt)   n=25   grammar 0.62   consistency 0.81   naturalness 0.79
+  all rated items, reference left out                  n=18   grammar -0.01   consistency 0.51   naturalness 0.47
 The reference continuations are rated highest by both the judge and the raters, which raises the
 correlation. The rows without the reference give the agreement on the models' own continuations.
