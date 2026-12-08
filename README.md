@@ -146,7 +146,7 @@ explains itself with `--help`. The input files and their sources are described i
 ```bash
 pip install -e ".[training,judge,analysis]"
 cd scripts/amharic
-export DATA=/path/to/data RUNS=/path/to/runs      # working folders, not committed
+export DATA=/path/to/data RUNS=/path/to/runs      # working folders
 A=../../data/amharic
 
 python generate_stories.py --words $A/amharic_wordlist.csv --template $A/generation_prompt.txt \
