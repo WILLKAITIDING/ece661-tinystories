@@ -75,7 +75,7 @@ conditions: 100,000 TinyStories stories, 3 epochs, one seed.
 
 Per-run configurations, training curves and generated stories: `results/phase2/`.
 
-# Trained Model Checkpoints
+### Trained Model Checkpoints
 
 The final trained checkpoints for all ten English language models are available on Google Drive (https://drive.google.com/drive/folders/15aYOKo4B97SdGZZM8KScDRmYqWGfBn6S?usp=drive_link).
 
