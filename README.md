@@ -75,6 +75,20 @@ conditions: 100,000 TinyStories stories, 3 epochs, one seed.
 
 Per-run configurations, training curves and generated stories: `results/phase2/`.
 
+# Trained Model Checkpoints
+
+The final trained checkpoints for all ten English language models are available on Google Drive (https://drive.google.com/drive/folders/15aYOKo4B97SdGZZM8KScDRmYqWGfBn6S?usp=drive_link).
+
+The collection includes five architectures at approximately 5M and 10M non-embedding parameters:
+
+- GPT-Neo baseline
+- Deep-narrow Transformer
+- Shallow-wide Transformer
+- Modernized Transformer (RMSNorm, RoPE, GQA, GEGLU)
+- minGRU
+
+Each model directory contains the final trained weights, model configuration, and tokenizer files. The corresponding architecture implementations, training configurations, evaluation notebooks, and experimental results are available in this repository.
+
 ## Phase 3: Transfer to Amharic
 
 **Corpus.** 50,000 Amharic children's stories written by Gemini 3.8 Flash, following the
